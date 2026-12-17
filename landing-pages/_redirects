@@ -1,3 +1,7 @@
-# The bare subdomain has no page of its own: send visitors to the main site.
-/            https://fitxstudio.com.au   302
-/README.md   /lockin/                    301
+# fitxstudio.com.au on Netlify, while the main site is still on Square.
+# /lockin, /signature and /online are real files here, so Netlify serves them first.
+# Every other address is passed through, behind the scenes, to the Square site,
+# so visitors still see the current website at fitxstudio.com.au.
+/README.md   /lockin/   301
+/GO-LIVE.md  /lockin/   301
+/*           https://fit-x-studio-108881.square.site/:splat   200

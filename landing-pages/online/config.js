@@ -39,7 +39,7 @@ window.PAGE_CONFIG = {
   links: {
     onlineApply: '{{ONLINE_APPLY_URL}}',
     signatureOnlinePrepay: '{{SIGNATURE_ONLINE_PREPAY_URL}}',
-    lockIn: '../lockin/index.html', // change to /lockin once the pages are hosted
+    lockIn: '../lockin/index.html', // works on the preview and on fitxstudio.com.au
     igDm: '{{IG_DM_URL}}',
     terms: '{{TERMS_URL}}',
     privacy: '{{PRIVACY_URL}}',

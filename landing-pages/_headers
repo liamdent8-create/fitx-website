@@ -1,7 +1,10 @@
-# Netlify headers for the landing pages.
-# PRE-LAUNCH: keeps search engines from listing the pages while links are still placeholders.
-# Delete the two lines under "/*" on launch day.
-/*
+# PRE-LAUNCH: keeps search engines from listing the campaign pages while links are placeholders.
+# Delete these three blocks on launch day.
+/lockin/*
+  X-Robots-Tag: noindex
+/signature/*
+  X-Robots-Tag: noindex
+/online/*
   X-Robots-Tag: noindex
 
 /assets/*
