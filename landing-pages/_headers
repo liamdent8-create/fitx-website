@@ -1,0 +1,8 @@
+# Netlify headers for the landing pages.
+# PRE-LAUNCH: keeps search engines from listing the pages while links are still placeholders.
+# Delete the two lines under "/*" on launch day.
+/*
+  X-Robots-Tag: noindex
+
+/assets/*
+  Cache-Control: public, max-age=604800

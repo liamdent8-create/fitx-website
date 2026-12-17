@@ -82,7 +82,9 @@ body { background: var(--sig-pink); }
 .recipes { display: flex; gap: 0.9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.75rem; margin-top: 1.5rem; }
 .recipe { flex: 0 0 12.5rem; scroll-snap-align: start; background: #fff; border-radius: 1.25rem; overflow: hidden; }
 .recipe img, .recipe .ph-box { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 0; min-height: 0; border: 0; border-bottom: 2px dashed rgba(178, 16, 16, 0.4); font-size: 0.75rem; }
+.recipe img { border-bottom: 0; }
 .recipe p { margin: 0; padding: 0.75rem 0.9rem; font-weight: 700; font-size: 0.95rem; }
+.recipe small { display: block; margin-top: 0.2rem; font-weight: 600; font-size: 0.8rem; color: var(--muted); }
 
 /* Timeline dots in red */
 .timeline li::before { background: var(--sig-red); }

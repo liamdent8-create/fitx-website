@@ -56,10 +56,18 @@ window.PAGE_CONFIG = {
     replyTime: 'an hour',
   },
 
-  // Recipe peek: add real photos from the recipe book here, e.g. { name: 'Butter Chicken', src: '../assets/photos/recipe-butter-chicken.webp' }
+  // Recipe peek: photos, calories and protein per serve from the FIT X recipe book (draft 17).
+  // To add one: { name: 'Carbonara', cal: 660, protein: '70g', src: '../assets/photos/recipes/carbonara.webp' }
   recipes: [
-    { name: 'Butter Chicken' }, { name: 'Hot Honey Beef Bowls' }, { name: 'Big Mac Burger Bowl' }, { name: 'Vodka Pasta' },
-    { name: 'Tuscan Chicken Orzo' }, { name: 'Mongolian Beef Stir Fry' }, { name: 'Lamb Gyros' }, { name: 'Caesar Bagel' },
-    { name: 'Salmon & Rice Bowl' }, { name: 'M&M Protein Bar' },
+    { name: 'Butter Chicken', cal: 538, protein: '37g', src: '../assets/photos/recipes/butter-chicken.webp' },
+    { name: 'Hot Honey Beef Bowls', cal: 558, protein: '48g', src: '../assets/photos/recipes/hot-honey-beef-bowls.webp' },
+    { name: 'Big Mac Burger Bowl', cal: 531, protein: '45g', src: '../assets/photos/recipes/big-mac-burger-bowl.webp' },
+    { name: 'Vodka Pasta', cal: 472, protein: '46g', src: '../assets/photos/recipes/vodka-pasta.webp' },
+    { name: 'Tuscan Chicken Orzo', cal: 619, protein: '62g', src: '../assets/photos/recipes/tuscan-chicken-orzo.webp' },
+    { name: 'Mongolian Beef Stir Fry', cal: 540, protein: '27g', src: '../assets/photos/recipes/mongolian-beef-stir-fry.webp' },
+    { name: 'Lamb Gyros', cal: 493, protein: '32g', src: '../assets/photos/recipes/lamb-gyros.webp' },
+    { name: 'Caesar Bagel', cal: 500, protein: '36g', src: '../assets/photos/recipes/caesar-bagel.webp' },
+    { name: 'Salmon & Rice Bowl', cal: 597, protein: '35g', src: '../assets/photos/recipes/salmon-rice-bowl.webp' },
+    { name: 'M&M Protein Bar', cal: 333, protein: '18g', src: '../assets/photos/recipes/mm-protein-bar.webp' },
   ],
 };

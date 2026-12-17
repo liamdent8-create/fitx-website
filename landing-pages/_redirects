@@ -1,0 +1,3 @@
+# The bare subdomain has no page of its own: send visitors to the main site.
+/            https://fitxstudio.com.au   302
+/README.md   /lockin/                    301
