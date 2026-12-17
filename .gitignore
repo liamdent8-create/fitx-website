@@ -5,3 +5,4 @@ dist/
 .env.*
 assets/raw/
 .DS_Store
+landing-pages/lp-server.log

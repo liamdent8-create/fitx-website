@@ -3,5 +3,6 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://fitxstudio.com.au',
-  integrations: [sitemap({ filter: (page) => !page.endsWith('fitxstudio.com.au/') })],
+  // /online/ is a plain HTML page copied in after the build (scripts/add-landing-pages.mjs).
+  integrations: [sitemap({ customPages: ['https://fitxstudio.com.au/online/'] })],
 });

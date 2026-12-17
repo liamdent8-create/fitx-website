@@ -1,0 +1,19 @@
+# Netlify redirects for fitxstudio.com.au. One rule per line: from  to  status.
+
+# The old mums and bubs page is now the mums and bubs class page.
+/mums-and-bubs                          /classes/mums-and-bubs   301
+
+# Old Square website addresses, so Google results and old links still land somewhere useful.
+/class-options-and-timetable            /timetable               301
+/memberships                            /studio#pricing          301
+/other-services                         /                        301
+/shop/online-coaching/*                 /online/                 301
+/shop/studio/*                          /studio                  301
+/shop/apparel/*                         https://fitxapparelaustralia.myshopify.com   301
+/shop/personal-training/*               /                        301
+/shop/*                                 /                        301
+/s/*                                    /                        301
+
+# Landing page folders: their notes files aren't pages.
+/README.md                              /                        301
+/GO-LIVE.md                             /                        301

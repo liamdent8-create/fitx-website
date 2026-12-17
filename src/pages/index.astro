@@ -1,12 +1,241 @@
 ---
+// Home: one question (where will you train?) sends people to the studio
+// funnel or online coaching. Everything else is a short tour: classes,
+// real reviews, apparel, how to find us. Copy lives in content/home.json.
 import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import Photo from '../components/Photo.astro';
+import T from '../components/T.astro';
+import site from '../../content/site.json';
+import prices from '../../content/prices.json';
+import classes from '../../content/classes.json';
+import testimonials from '../../content/testimonials.json';
+import c from '../../content/home.json';
+
+import floorLand from '../assets/studio/gym-floor-landscape.jpg';
+import strengthClass from '../assets/classes/strength-class.jpg';
+import pilatesClass from '../assets/classes/mat-pilates-class.jpg';
+import mumsClass from '../assets/classes/mums-and-bubs-class.jpg';
+import hiitClass from '../assets/classes/hiit-med-ball.jpg';
+import miniBar from '../assets/classes/mini-bar.jpg';
+import rack from '../assets/studio/squat-rack.jpg';
+import dumbbells from '../assets/studio/dumbbell-rack.jpg';
+import pilatesRoom from '../assets/studio/pilates-room-mat.jpg';
+import coachLoz from '../assets/home/coach-loz.jpg';
+
+const photos: Record<string, ImageMetadata> = { 'strength-class': strengthClass, 'mat-pilates-class': pilatesClass, 'mums-and-bubs-class': mumsClass, 'hiit-med-ball': hiitClass, 'mini-bar': miniBar, 'squat-rack': rack, 'dumbbell-rack': dumbbells, 'pilates-room-mat': pilatesRoom, 'gym-floor-landscape': floorLand };
+const offer = prices.studio.startOffer;
+const summary = testimonials.summary;
+const reviews = testimonials.items.filter((t: any) => t.arm === 'studio' && (t.consent?.given === true || t.publicReview === true)).slice(0, c.reviews.show);
+const s = c.choose.studio;
+const o = c.choose.online;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HealthClub',
+  name: site.business,
+  url: new URL('/', Astro.site).toString(),
+  telephone: site.phone,
+  email: site.email,
+  image: new URL('/og-image.jpg', Astro.site).toString(),
+  address: { '@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.suburb, addressRegion: site.address.state, postalCode: site.address.postcode, addressCountry: 'AU' },
+  sameAs: [site.instagram.studio, site.instagram.brand],
+};
 ---
-<Base title="FIT X | Coach Loz, Cairns" description="FIT X: women's strength studio in Cairns, online coaching and apparel with Coach Loz.">
-  <main id="main" class="section">
-    <div class="narrow">
-      <h1 class="h2">FIT X</h1>
-      <p class="lede">Home page with the location question comes next. The studio sales page is ready to review.</p>
-      <a class="btn" href="/studio">Studio page</a>
-    </div>
+<Base title={c.seo.title} description={c.seo.description} path="/">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <Nav ctaHref="/studio" ctaLabel={`$${offer.price} trial`} links={[{ href: '/classes', label: 'Classes' }, { href: '/timetable', label: 'Timetable', mobile: true }, { href: '/online/', label: 'Online' }, { href: '/faq', label: 'FAQ' }]} />
+
+  {c.campaign.href && (
+    <p class="campaign" data-until={c.campaign.until}>
+      <span>{c.campaign.text}</span> <a href={c.campaign.href} data-cta="home-campaign">{c.campaign.link} <span aria-hidden="true">→</span></a>
+    </p>
+  )}
+
+  <main id="main">
+    <section class="hhero">
+      <div class="hhero__media" aria-hidden="true">
+        <Photo src={floorLand} alt="" ratio="auto" sizes="100vw" eager class="hhero__img" />
+      </div>
+      <div class="wrap hhero__content">
+        <p class="eyebrow" data-reveal>{c.hero.eyebrow}</p>
+        <h1 class="display" data-reveal style="--i:1">{c.hero.headline}</h1>
+        <p class="lede" data-reveal style="--i:2">{c.hero.sub}</p>
+      </div>
+    </section>
+
+    <!-- The one question: studio or online -->
+    <section class="section choose" aria-labelledby="choose-h">
+      <div class="wrap">
+        <h2 id="choose-h" class="center" data-reveal>{c.choose.headline}</h2>
+        <div class="paths">
+          <article class="path" data-reveal style="--i:1">
+            <Photo src={strengthClass} alt="Women doing barbell hip thrusts in a strength class at FIT X Studio" ratio="4 / 3" sizes="(min-width: 48rem) 50vw, 100vw" class="path__img" />
+            <div class="path__body">
+              <p class="path__label">{s.label}</p>
+              <h3 class="path__h">{s.title}</h3>
+              <p>{s.body}</p>
+              <p class="path__offer">{s.offer.replace('{price}', String(offer.price))}</p>
+              <a class="btn btn--go btn--big btn--block" href={s.href} data-cta="home-studio">{s.cta} <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="path__second" href={s.secondHref}>{s.second} ›</a>
+            </div>
+          </article>
+          <article class="path" data-reveal style="--i:2">
+            <Photo src={coachLoz} alt="Coach Loz" ratio="4 / 3" sizes="(min-width: 48rem) 50vw, 100vw" class="path__img path__img--top" />
+            <div class="path__body">
+              <p class="path__label">{o.label}</p>
+              <h3 class="path__h">{o.title}</h3>
+              <p>{o.body}</p>
+              <a class="btn btn--big btn--block path__btn" href={o.href} data-cta="home-online">{o.cta} <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Classes -->
+    <section class="section section--mist">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">{c.classes.eyebrow}</p>
+            <h2>{c.classes.headline}</h2>
+          </div>
+          <a class="link-more" href="/timetable">{c.classes.more}</a>
+        </div>
+        <div class="cgrid">
+          {classes.classes.map((k, n) => (
+            <a class="ccard" href={`/classes/${k.slug}`} data-reveal style={`--i:${n}`}>
+              {photos[k.photo] && <Photo src={photos[k.photo]} alt="" ratio="4 / 3" sizes="(min-width: 64rem) 25vw, (min-width: 48rem) 50vw, 100vw" class="ccard__img" />}
+              <span class="ccard__body">
+                <span class="ccard__label">{k.label}</span>
+                <span class="ccard__h">{k.name}</span>
+                <span class="ccard__more">See classes and book ›</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews, word for word -->
+    {reviews.length > 0 && (
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow">{summary.rating} <span class="stars" aria-hidden="true">★★★★★</span> · from {summary.count} reviews on {summary.source}</p>
+              <h2>{c.reviews.headline}</h2>
+            </div>
+            <a class="link-more" href={summary.url}>{c.reviews.more}</a>
+          </div>
+          <div class="reviews">
+            {reviews.map((t: any, i: number) => (
+              <blockquote class="review" data-reveal style={`--i:${i}`}>
+                <p class="review__stars" aria-label={`${t.rating ?? 5} out of 5 stars`}>★★★★★</p>
+                <p class="review__quote">“{t.quote}”</p>
+                <footer><cite>{t.name}</cite><span>{t.context}</span></footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <!-- Apparel -->
+    <section class="section section--navy apparel">
+      <div class="narrow center">
+        <p class="eyebrow" data-reveal>{c.apparel.eyebrow}</p>
+        <h2 data-reveal style="--i:1">{c.apparel.headline}</h2>
+        <div data-reveal style="--i:2"><a class="btn btn--light btn--big" href={site.links.apparel} data-cta="home-apparel">{c.apparel.cta} <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <!-- Find us -->
+    <section class="section visit">
+      <div class="wrap visit__grid">
+        <div data-reveal>
+          <p class="eyebrow">{c.visit.eyebrow}</p>
+          <h2>{c.visit.headline}</h2>
+        </div>
+        <div class="visit__rows" data-reveal style="--i:1">
+          <a href={site.mapsUrl}><span>Visit</span>{site.address.street}, {site.address.suburb} {site.address.state} {site.address.postcode}</a>
+          <p><span>Parking</span><T text={site.parking} /></p>
+          <a href={`tel:${site.phone.replace(/\s/g, '')}`}><span>Call</span>{site.phone}</a>
+          <a href={`mailto:${site.email}`}><span>Email</span>{site.email}</a>
+          <a href={`https://ig.me/m/${site.dm.account}`}><span>Instagram</span>@{site.dm.account}</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <Footer />
+
+  <script>
+    // Hide the campaign strip once its deadline has passed.
+    document.querySelectorAll<HTMLElement>('[data-until]').forEach((el) => {
+      const until = Date.parse(el.dataset.until || '');
+      if (until && Date.now() > until) el.remove();
+    });
+  </script>
 </Base>
+
+<style>
+  .campaign {
+    margin: 0; padding: 0.7rem 1rem; text-align: center; font-size: 0.92rem; font-weight: 600;
+    background: var(--accent); color: var(--on-accent, #0d1b36);
+  }
+  .campaign a { color: inherit; font-weight: 800; white-space: nowrap; text-underline-offset: 3px; }
+
+  .hhero { position: relative; isolation: isolate; color: #fff; background: var(--navy); min-height: min(78svh, 44rem); display: grid; align-items: end; overflow: hidden; }
+  .hhero__media { position: absolute; inset: 0; z-index: -1; }
+  .hhero__media :global(.hhero__img) { width: 100%; height: 100%; object-fit: cover; }
+  .hhero__media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 27, 54, 0.25) 0%, rgba(13, 27, 54, 0.55) 45%, rgba(13, 27, 54, 0.94) 100%); }
+  .hhero__content { padding-block: 6rem clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
+  .hhero .eyebrow { color: rgba(255, 255, 255, 0.85); }
+  .hhero .lede { color: rgba(255, 255, 255, 0.9); max-width: 36rem; }
+  .hhero .display { margin-bottom: 0.75rem; max-width: 14ch; }
+
+  .choose h2 { margin-bottom: 2rem; }
+  .paths { display: grid; gap: 1.25rem; }
+  @media (min-width: 48rem) { .paths { grid-template-columns: 1fr 1fr; } }
+  .path { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: var(--mist); }
+  .path :global(.path__img) { width: 100%; object-fit: cover; }
+  .path :global(.path__img--top) { object-position: 50% 20%; }
+  .path__body { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.5rem 1.5rem 1.75rem; flex: 1; }
+  .path__body p { margin: 0; }
+  .path__label { font-size: 0.85rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+  .path__h { font-family: var(--font-promo); font-style: italic; text-transform: uppercase; font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.4rem); line-height: 1; margin: 0; }
+  .path__offer { font-weight: 800; }
+  .path .btn { margin-top: auto; }
+  .path__btn { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .path__second { align-self: center; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: #2a62d6; }
+
+  .cgrid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .ccard { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: var(--paper); text-decoration: none; color: var(--ink); transition: transform 450ms var(--spring-fast), box-shadow 300ms var(--ease-out); }
+  .ccard:hover { transform: translateY(-3px); box-shadow: 0 24px 48px -32px rgba(13, 27, 54, 0.5); }
+  .ccard :global(.ccard__img) { width: 100%; object-fit: cover; }
+  .ccard__body { display: grid; gap: 0.35rem; padding: 1.25rem 1.4rem 1.5rem; }
+  .ccard__label { font-size: 0.85rem; font-weight: 700; color: var(--ink-soft); }
+  .ccard__h { font-family: var(--font-promo); font-style: italic; text-transform: uppercase; font-size: 1.55rem; line-height: 1.02; }
+  .ccard__more { margin-top: 0.4rem; font-weight: 700; color: #2a62d6; }
+
+  .stars { color: #ffb400; letter-spacing: 0.08em; }
+  .reviews { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+  .review { margin: 0; padding: 1.6rem; border-radius: var(--radius); background: var(--mist); display: grid; gap: 0.75rem; align-content: start; }
+  .review__stars { color: #ffb400; letter-spacing: 0.1em; margin: 0; font-size: 1.05rem; }
+  .review__quote { margin: 0; font-size: 1.06rem; line-height: 1.5; }
+  .review footer { display: grid; gap: 0.1rem; font-size: 0.88rem; color: var(--ink-soft); }
+  .review cite { font-style: normal; font-weight: 700; color: var(--ink); }
+
+  .apparel .eyebrow { color: var(--on-navy-soft); }
+  .apparel h2 { margin-bottom: 1.5rem; }
+
+  .visit__grid { display: grid; gap: 1.5rem; }
+  @media (min-width: 48rem) { .visit__grid { grid-template-columns: 1fr 1.3fr; align-items: start; } }
+  .visit__rows { display: grid; gap: 0.25rem; }
+  .visit__rows > * { display: grid; gap: 0.1rem; padding: 0.85rem 0; margin: 0; border-bottom: 1px solid rgba(13, 27, 54, 0.12); color: var(--ink); text-decoration: none; }
+  .visit__rows a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .visit__rows span { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+</style>

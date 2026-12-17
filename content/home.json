@@ -1,0 +1,58 @@
+{
+  "_note": "Home page (fitxstudio.com.au/). Every line here is editable. The campaign banner hides itself after 'until' (Cairns time). Leave 'campaign.href' blank to hide it.",
+  "seo": {
+    "title": "FIT X Studio | Women's Strength Studio Cairns + Online Coaching",
+    "description": "Women only strength and Pilates studio in Manunda, Cairns, and online coaching anywhere in Australia with Coach Loz. Try 2 weeks unlimited for $89."
+  },
+  "campaign": {
+    "text": "The 8 Week Lock In Challenge. Doors close Sat 9 Jan, 12pm.",
+    "link": "See the challenge",
+    "href": "/lockin/",
+    "until": "2027-01-09T12:00:00+10:00"
+  },
+  "hero": {
+    "eyebrow": "Women only · Cairns and online",
+    "headline": "Get strong with Coach Loz.",
+    "sub": "Coached strength and mat Pilates at our Cairns studio, or a program built for you, anywhere in Australia."
+  },
+  "choose": {
+    "headline": "Where will you train?",
+    "studio": {
+      "label": "In Cairns",
+      "title": "FIT X Studio",
+      "body": "Coached strength, mat Pilates, mums and bubs and open gym. Women only, in Manunda.",
+      "offer": "Try 2 weeks unlimited for ${price}",
+      "cta": "See the studio",
+      "href": "/studio",
+      "second": "Classes and timetable",
+      "secondHref": "/classes"
+    },
+    "online": {
+      "label": "Anywhere in Australia",
+      "title": "Online coaching",
+      "body": "A program built for you. Your plan in your pocket. Coach Loz holding you accountable every step of the way.",
+      "cta": "See online coaching",
+      "href": "/online/"
+    }
+  },
+  "classes": {
+    "eyebrow": "The studio",
+    "headline": "Our classes.",
+    "more": "See this week's timetable"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "headline": "What members say.",
+    "more": "Read them on Google",
+    "show": 3
+  },
+  "apparel": {
+    "eyebrow": "FIT X Apparel",
+    "headline": "Train in FIT X.",
+    "cta": "Shop apparel"
+  },
+  "visit": {
+    "eyebrow": "Find us",
+    "headline": "Manunda, Cairns."
+  }
+}

@@ -1,5 +1,7 @@
 # Putting the campaign pages live
 
+> **Update 17 Dec:** the landing pages are now part of the whole new site, built and deployed together (see GO-LIVE.md in the main folder). Once fitxstudio.com.au points at Netlify they live at fitxstudio.com.au/lockin/, /signature/ and /online/. Options A and B below are no longer needed.
+
 The Lock In, Signature and Online pages are on Netlify (project **fitx-pages**, set up 17 Dec):
 
 - https://fitx-pages.netlify.app/lockin/

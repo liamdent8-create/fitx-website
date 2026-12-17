@@ -1,5 +1,0 @@
-# Campaign pages site. /lockin, /signature and /online are real files here.
-# Anything else goes to the main website.
-/README.md   /lockin/                          301
-/GO-LIVE.md  /lockin/                          301
-/*           https://www.fitxstudio.com.au/    302
