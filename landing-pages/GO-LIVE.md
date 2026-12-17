@@ -6,13 +6,11 @@ The goal: **fitxstudio.com.au/lockin**, **/signature** and **/online** show the 
 
 How it works: the web address moves from Square to Netlify. Netlify serves the three campaign pages itself and passes every other address through to the Square site behind the scenes (its own address is `fit-x-studio-108881.square.site`). This is set in `landing-pages/_redirects`.
 
-## 1. Netlify (5 minutes)
+## 1. Netlify (done 17 Dec)
 
-1. Sign in at netlify.com (or sign up free with GitHub, using the account that owns `liamdent8-create/fitx-website`).
-2. **Add new project → Import an existing project → GitHub →** `fitx-website`.
-3. Settings: **Base directory** `landing-pages` · **Build command** leave empty · **Publish directory** `landing-pages`. Click **Deploy**.
-4. **Project configuration → Change project name →** `fitx-pages`. The test address is now `https://fitx-pages.netlify.app`.
-5. Tell Claude. Claude checks the test address: the campaign pages load, and the home page, timetable and shop pages pass through to Square correctly. **Nothing changes on the real address yet.**
+Claude created the Netlify project **fitx-pages** with Liam's access token and uploaded the pages. Test address: `https://fitx-pages.netlify.app`. To upload changes later, ask Claude (it zips `landing-pages/` and sends it to Netlify), or drag the `landing-pages` folder onto the project's **Deploys** page in Netlify.
+
+New Netlify accounts switch on **Netlify login protection**, which hides the site behind a Netlify sign-in. It has to be off for the public: **fitx-pages → Project configuration → Access & security → Visitor access → Netlify login protection → Disable**.
 
 ## 2. Connect fitxstudio.com.au (only after Claude and Lauren say go)
 
