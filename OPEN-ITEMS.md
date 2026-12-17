@@ -90,7 +90,7 @@ Every `[[NEEDS LAUREN: …]]` on the site is listed here. Nothing goes live unti
 | Minimum terms | Premium 3 months; Strength, Pilates and Open Gym 6 months | 2026-11-06 |
 | Saturday HIIT | Female only like everything else; partner card and partner FAQ removed | 2026-11-06 |
 | Featured reviews | Approved by Lauren | 2026-11-06 |
-| Accent colour | Volt approved | 2026-11-06 |
+| Accent colour | Pink #FF66C4 (changed from volt, 17 Dec) | 2026-12-17 |
 | Mums and bubs funnel page | Replaced by a simple class page at /classes/mums-and-bubs (old URL redirects) | 2026-11-06 |
 | Hero video loop | 7.6-second silent loop of coaching moments cut from the VSL, on the studio page | 2026-11-06 |
 | Class photos | Strength, mat Pilates, mums and bubs, HIIT and mini bar photos added (location data stripped) to the studio tiles and gallery, class pages and classes hub | 2026-11-08 |

@@ -6,15 +6,15 @@ One page for anyone making a page, ad, post or Canva design. The code version of
 
 | Role | Colour | Hex | Use it for |
 |---|---|---|---|
-| Quiet 1 | Navy | `#0D1B36` | Headings, dark sections, the header bar, text on volt |
+| Quiet 1 | Navy | `#0D1B36` | Headings, dark sections, the header bar, text on pink |
 | Quiet 2 | White / mist | `#FFFFFF` / `#F5F5F7` | Backgrounds and cards |
-| **Loud** | **Volt** | **`#D4FF3D`** | **Only things we want clicked or noticed first: the $89 trial button, the $89 price, the offer banner, "Best value"** |
+| **Loud** | **Pink** | **`#FF66C4`** | **Only things we want clicked or noticed first: the $89 trial button, the $89 price, the offer banner, "Best value"** |
 | Support | Slate (logo tile) | `#556280` | Small accents, never buttons |
 | Support | Ice (neon sign) | `#A9DCFF` | Ticks and outlines on navy only |
 
 Rules:
-- Volt text always sits on navy, and navy text always sits on volt. Never put white text on volt, or volt text on white.
-- One volt thing per screen where possible. If everything is loud, nothing is.
+- Pink text always sits on navy, and navy text always sits on pink (6.5:1 contrast). Never put white text on pink (2.6:1), or pink text on white.
+- One pink thing per screen where possible. If everything is loud, nothing is.
 - No purple-to-blue gradients and no glowing orbs.
 
 ## Type
@@ -43,7 +43,7 @@ Rules:
 ## Buttons and links
 
 - Say exactly what happens: "Claim my 2 weeks", "Try 2 weeks for $89", "Book a class". Never just "Learn more" or "Submit".
-- Trial buttons are volt. Everything else is quiet (navy, white or a text link).
+- Trial buttons are pink. Everything else is quiet (navy, white or a text link).
 
 ## Logo
 

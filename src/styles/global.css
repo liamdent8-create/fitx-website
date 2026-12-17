@@ -29,8 +29,8 @@
   --slate: #556280;        /* the blue behind the square logo tile */
   /* Two quiet colours (navy, white) and one loud one. The accent is only for
      the thing we want clicked: the $89 trial. */
-  --accent: #d4ff3d;
-  --accent-hover: #e4ff85;
+  --accent: #ff66c4;
+  --accent-hover: #ff8fd3;
   --on-accent: #0d1b36;
 
   /* Fast response for direct feedback (press, hover) */
