@@ -56,6 +56,14 @@ Every `[[NEEDS LAUREN: …]]` on the site is listed here. Nothing goes live unti
 | 67 | Set "fit x vsl for claude.MP4" in Google Drive back to Restricted sharing (it was opened by link so it could be downloaded) | Drive | Lauren | Open |
 | 68 | **Photo consent:** the new class photos show members' faces (and bubs in the mums and bubs photo). Your privacy policy (section 11) says photos are only used for marketing with consent. Please confirm everyone pictured, and the parents of the bubs, said yes | Photos | Lauren | Open |
 | 69 | **DM keyword is now TRIAL on the website** (was LIFT). Set the ManyChat trigger on @fitx.studio.au to TRIAL, or keep LIFT working as well, so people who DM the new word get the reply | ManyChat | Lauren | Open |
+| 70 | **Landing pages: where will they be hosted?** (/lockin, /signature, /online). Your prompt says the main site is on Square Online, but the new site is built for Netlify. Nothing is deployed yet | Landing pages | Lauren / Liam | Open |
+| 71 | **Landing page links:** STUDIO_JOIN, SIGNATURE_STUDIO, SIGNATURE_PREPAY, SIGNATURE_ONLINE_PREPAY, ONLINE_APPLY, SIGNATURE_UPGRADE, SIGNATURE_ONLINE_UPGRADE, CHALLENGE_FEE, WAITLIST, IG_DM, TERMS, PRIVACY. Fill in each page's config.js | Landing pages | Lauren | Open |
+| 72 | **Lock In page text:** MIN_TERM_OTHER_PLANS, SCAN_LOCATION, points per action (PTS ×4), prize values for the meals and physio packs, WEEK0_DATES, BLOCK2_DATE, FINALE_DATE, MIN_AGE, PADLOCK_PHOTO, TESTIMONIAL_1–3, and confirm the body scan and events are in Cairns | Landing pages | Lauren | Open |
+| 73 | **Signature page text:** RECIPE_PHOTOS (real photos from the book), LOZ_ANSWER (track every bite?), CANCELLATION_NOTICE | Landing pages | Lauren | Open |
+| 74 | **Online page text:** SETUP_TIME, NEW_BLOCK_EVERY_X_WEEKS, MIN_TERM_STRONG_FUEL, BONUS_DEADLINE, RESULT_SLIDE_1–6, LOZ_PHOTO, CANCELLATION_NOTICE | Landing pages | Lauren | Open |
+| 75 | **All three pages:** META_PIXEL_ID, GA4_ID, REPLY_TIME. ManyChat keywords LOCKIN, SIGNATURE and STRONG need replies set up | Landing pages | Lauren | Open |
+| 76 | **Lock In maths with the early bird:** the "$15 more" and "$33 less" ribbons use the $249 entry. With the $199 early bird, Premium + Lock In is $799 (Signature is $65 more) and Strong + Lock In is $559 (Signature Online is $17 more). Keep the ribbons as they are, or reword them while early bird is open? | Landing pages | Lauren | Open |
+| 77 | **Most Improved pack:** items add to $1,111, the copy says $1,100. Which is right? | Landing pages | Lauren | Open |
 
 ## Closed
 | Item | Resolution | Date |

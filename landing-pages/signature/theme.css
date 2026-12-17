@@ -1,0 +1,119 @@
+/* FIT X Signature: pink page, red accents, white cards, cream bands (no black blocks) */
+:root {
+  --sig-pink: #ffadd7;
+  --sig-red: #b21010;
+  --sig-red-deep: #8f0c0c;
+  --cream: #fff4e6;
+  --ink: #1e1416;
+
+  --page-bg: var(--sig-pink);
+  --page-fg: var(--ink);
+  --muted: #4a3439;          /* 7.4:1 on pink */
+  --surface: #ffffff;
+  --surface-fg: var(--ink);
+  --surface-muted: #5a4a4e;
+  --line: rgba(30, 20, 22, 0.14);
+  --brand: var(--sig-red);
+  --brand-hover: var(--sig-red-deep);
+  --on-brand: #ffffff;
+  --accent-text: var(--ink); /* red on pink is only 4.1:1, so small labels stay ink */
+  --band-bg: var(--cream);
+  --band-fg: var(--ink);
+  --band-muted: #5a4a4e;
+  --focus: #1e1416;
+}
+
+body { background: var(--sig-pink); }
+.btn--ghost { color: var(--ink); border-color: var(--ink); }
+
+/* Hero: cream line then red line. Cream on pink is too faint to read on its own (1.6:1),
+   so the cream line gets a red outline and a red drop shadow, sticker style. */
+.hero h1 { font-size: clamp(3.2rem, 1.4rem + 8vw, 5.9rem); line-height: 0.92; }
+.hero .hl--1 {
+  color: var(--cream);
+  -webkit-text-stroke: 2px var(--sig-red);
+  paint-order: stroke fill;
+  text-shadow: 0.06em 0.06em 0 var(--sig-red);
+}
+.hero .hl--2 { color: var(--sig-red); margin-top: 0.08em; }
+.hero__sub { font-size: clamp(1.2rem, 1rem + 0.8vw, 1.5rem); font-weight: 700; margin: 0; }
+.hero__badge {
+  display: inline-block; margin-top: 1.25rem; padding: 0.6rem 1rem; border-radius: 999px;
+  background: #fff; color: var(--ink); font-weight: 700; font-size: 0.9rem; border: 2px solid var(--sig-red);
+}
+.hero__media img { border-radius: 999px 999px var(--radius) var(--radius); aspect-ratio: 4 / 5; border: 6px solid #fff; object-position: 40% 15%; }
+@media (min-width: 60rem) { .hero__media img { aspect-ratio: 4 / 5; } }
+
+/* Coach Loz quote band */
+.quote { background: var(--cream); }
+.quote blockquote { margin: 0; font: 400 clamp(1.7rem, 1.2rem + 2vw, 2.8rem)/1.08 var(--font-display); text-transform: uppercase; }
+.quote figcaption { margin-top: 1rem; color: var(--sig-red); font-weight: 800; font-size: 1.1rem; }
+
+/* Cards */
+.card { border: 0; }
+.card h3 { color: var(--sig-red); }
+
+/* What's inside */
+.inside { background: #fff; border-radius: 1.5rem; padding: clamp(1.25rem, 0.8rem + 2vw, 2.5rem); margin-top: 1.5rem; }
+.inside h3 { font: 400 clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem)/1 var(--font-display); text-transform: uppercase; margin: 0 0 1rem; }
+.inside h3 span { color: var(--sig-red); }
+.inside .dots { columns: 1; column-gap: 2.5rem; }
+@media (min-width: 48rem) { .inside .dots { columns: 2; } }
+.inside .dots li { break-inside: avoid; margin-bottom: 0.55rem; }
+.inside .dots li::marker { color: var(--sig-red); }
+.seg { background: #fff; border-color: transparent; }
+
+/* Girl maths */
+.girl { background: #fff; border-radius: 1.5rem; padding: clamp(1.5rem, 1rem + 2vw, 3rem); position: relative; overflow: hidden; }
+.girl__line { font: 400 clamp(1.5rem, 1.1rem + 1.6vw, 2.4rem)/1.15 var(--font-display); text-transform: uppercase; margin: 0 0 0.6rem; }
+.girl__line b { color: var(--sig-red); font-weight: 400; }
+.girl__save { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.25rem; padding-top: 1.25rem; border-top: 2px dashed rgba(30, 20, 22, 0.2); }
+.girl__save strong { font: 400 clamp(2.6rem, 1.6rem + 4.5vw, 5rem)/0.95 var(--font-display); text-transform: uppercase; color: var(--sig-red); font-weight: 400; }
+.sticker {
+  display: inline-block; transform: rotate(-6deg); background: var(--sig-red); color: #fff;
+  font: 400 clamp(1.8rem, 1.3rem + 2vw, 2.8rem)/1 var(--font-display); padding: 0.4rem 1rem 0.5rem; border-radius: 0.6rem;
+  box-shadow: 0.25rem 0.25rem 0 var(--ink);
+}
+
+/* Doing the Lock In? tiles */
+.tiles { display: grid; gap: 1rem; margin: 1.5rem 0; }
+@media (min-width: 48rem) { .tiles { grid-template-columns: 1fr 1fr; } }
+.tile { border-radius: 1.5rem; padding: 1.75rem 1.5rem; }
+.tile--red { background: var(--sig-red); color: #fff; }
+.tile--cream { background: var(--cream); color: var(--ink); }
+.tile__label { font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; margin: 0 0 0.4rem; }
+.tile__big { font: 400 clamp(3rem, 2rem + 4vw, 4.8rem)/0.95 var(--font-display); text-transform: uppercase; margin: 0 0 0.75rem; }
+.tile--cream .tile__big { color: var(--sig-red); }
+
+/* Recipe peek */
+.recipes { display: flex; gap: 0.9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.75rem; margin-top: 1.5rem; }
+.recipe { flex: 0 0 12.5rem; scroll-snap-align: start; background: #fff; border-radius: 1.25rem; overflow: hidden; }
+.recipe img, .recipe .ph-box { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 0; min-height: 0; border: 0; border-bottom: 2px dashed rgba(178, 16, 16, 0.4); font-size: 0.75rem; }
+.recipe p { margin: 0; padding: 0.75rem 0.9rem; font-weight: 700; font-size: 0.95rem; }
+
+/* Timeline dots in red */
+.timeline li::before { background: var(--sig-red); }
+.timeline { border-color: var(--sig-red); }
+
+/* Pricing */
+.price { background: #fff; border: 3px solid var(--sig-red); border-radius: 1.5rem; padding: 2.25rem 1.5rem 1.75rem; text-align: center; max-width: 30rem; margin: 2rem auto 0; position: relative; }
+.price__badge { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); background: var(--sig-red); color: #fff; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.08em; padding: 0.45rem 1rem; border-radius: 999px; white-space: nowrap; }
+.price h3 { font: 400 clamp(1.7rem, 1.3rem + 1.4vw, 2.3rem)/1 var(--font-display); text-transform: uppercase; margin: 0 0 0.5rem; }
+.price__num { font: 400 clamp(4rem, 3rem + 4vw, 5.5rem)/1 var(--font-display); color: var(--sig-red); margin: 0; }
+.price__num small { font-size: 0.4em; }
+.price .btn { margin-top: 1.25rem; }
+.price-dm { text-align: center; margin-top: 1rem; }
+
+.lockall { background: var(--cream); border-radius: 1.5rem; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); margin-top: 2.5rem; }
+.lockall h3 { font: 400 clamp(2.2rem, 1.6rem + 2.5vw, 3.4rem)/1 var(--font-display); color: var(--sig-red); text-transform: uppercase; margin: 0 0 0.75rem; }
+.lockall s { color: var(--muted); }
+.lockall .prices { font-weight: 800; font-size: 1.15rem; }
+
+/* Final CTA: red block, white text */
+.final--red { background: var(--sig-red); color: #fff; --focus: #ffffff; }
+.final--red h2 { font-size: clamp(2.4rem, 1.4rem + 4.2vw, 4.4rem); }
+.final--red .btn { background: #fff; color: var(--sig-red); }
+.final--red .btn:hover { background: var(--cream); }
+
+.footer { background: var(--cream); color: var(--ink); }
+.sticky-cta { background: var(--cream); }

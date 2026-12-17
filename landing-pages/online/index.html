@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FIT X Online Coaching | Anywhere in Australia</title>
+  <meta name="description" content="Walk into any gym knowing exactly what to do. A program built for you by Coach Loz, in the FIT X app, anywhere in Australia.">
+  <meta property="og:title" content="FIT X Online Coaching">
+  <meta property="og:description" content="Walk into any gym knowing exactly what to do. A program built for you, in your pocket.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/photos/og-online.jpg">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="../assets/logo/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="dark">
+    <div class="topbar">
+      <div class="wrap">
+        <a class="logo" href="#main" aria-label="FIT X Studio"><img src="../assets/logo/fitx-logo-white.png" alt="FIT X Studio" width="720" height="450"></a>
+        <nav class="topnav" aria-label="Page sections">
+          <a href="#how">How it works</a>
+          <a href="#plans">Plans</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="eyebrow">FIT X ONLINE COACHING · ANYWHERE IN AUSTRALIA</p>
+          <h1 id="hero-title"><span class="hl hl--1">WALK INTO ANY GYM</span><span class="hl hl--2">KNOWING EXACTLY WHAT TO DO.</span></h1>
+          <p class="hero__sub"><span>A program built for you.</span><span>Your plan in your pocket.</span><span>Holding you accountable every step of the way.</span></p>
+          <div class="btn-row" data-sticky-anchor>
+            <a class="btn" href="#plans" data-track="online_hero_find_my_plan">Find my plan</a>
+            <a class="btn btn--ghost" href="#how" data-track="online_hero_how_it_works">How it works</a>
+          </div>
+          <p class="trust">6+ years of experience · Over 500 women trained · Cairns-built, Australia-wide</p>
+        </div>
+        <div class="hero__media">
+          <img src="../assets/photos/IMG_6440.webp" alt="A FIT X member in glasses lifting dumbbells" width="787" height="1400" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main id="main">
+    <!-- 2. Sound familiar? -->
+    <section class="section familiar" aria-labelledby="fam-title">
+      <div class="wrap">
+        <h2 id="fam-title">Sound familiar?</h2>
+        <div class="cards cards--3">
+          <div class="card"><p>"I download programs and never finish them."</p></div>
+          <div class="card"><p>"I don't know if I'm doing it right, so I give up."</p></div>
+          <div class="card"><p>"I train hard and still don't know what to eat."</p></div>
+        </div>
+        <p class="familiar__line">That's not a motivation problem. <b>It's a no-coach problem.</b></p>
+      </div>
+    </section>
+
+    <!-- 3. How it works -->
+    <section class="section" id="how" aria-labelledby="how-title" style="padding-top:0">
+      <div class="wrap">
+        <h2 id="how-title">How it works</h2>
+        <ol class="cards cards--4 steps" role="list">
+          <li class="card"><h3>Apply.</h3><p>2-minute form.</p></li>
+          <li class="card"><h3>Loz messages you.</h3><p>We pick the right plan together.</p></li>
+          <li class="card"><h3>Your program lands in the FIT X app.</h3><p>Home or gym, built around your week. <span data-text="text.setupTime">{{SETUP_TIME}}</span></p></li>
+          <li class="card"><h3>Check in and progress.</h3><p>Weekly accountability checks and form feedback keep you moving.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Pricing -->
+    <section class="section dark" id="plans" aria-labelledby="plans-title">
+      <div class="wrap">
+        <p class="eyebrow">Pick your plan</p>
+        <h2 id="plans-title">Coaching that fits your week</h2>
+        <div class="plans">
+          <article class="plan plan--sig">
+            <span class="plan__badge">BEST VALUE</span>
+            <h3>FIT X Signature Online</h3>
+            <p class="plan__price"><span data-money="signatureOnline">$80</span><small>/wk</small></p>
+            <p class="plan__pitch">Training + nutrition + an optional call with Loz every fortnight.</p>
+            <ul class="ticks">
+              <li>Everything in FIT X Strong</li>
+              <li>Everything in FIT X Fuel</li>
+              <li>Optional fortnightly check-in call with Coach Loz, on request</li>
+              <li data-when="before"><b>8-Week Lock In entry included</b> (join by <span data-text="dates.doorsClose">Sun 10 Jan</span>)</li>
+            </ul>
+            <p class="plan__value">Strong (<span data-money="strong">$45</span>) + Fuel (<span data-money="fuel">$60</span>) = <span data-money="girlOnlineSum">$105</span>. Signature Online = <span data-money="signatureOnline">$80</span>. Save <span data-money="girlOnlineSave">$25</span> a week.</p>
+            <a class="btn btn--block" data-href="links.onlineApply" data-track="online_plans_apply_signature_online">Apply for Signature Online</a>
+          </article>
+          <article class="plan plan--strong">
+            <span class="plan__badge">MOST POPULAR</span>
+            <h3>FIT X Strong</h3>
+            <p class="plan__price"><span data-money="strong">$45</span><small>/wk</small></p>
+            <p class="plan__pitch">Your program, your coach, in your pocket.</p>
+            <ul class="ticks">
+              <li>Custom program in the FIT X app, home or gym <span data-text="text.newBlockEvery">{{NEW_BLOCK_EVERY_X_WEEKS}}</span></li>
+              <li>Programmed workouts with video demos</li>
+              <li>Form feedback on your lifts</li>
+              <li>Weekly accountability checks</li>
+              <li>Daily habits to tick off</li>
+              <li data-when="before">Lock In entry: + <span data-money="lockInEntry">$249</span><span data-eb="open"> (<span data-money="earlyBirdEntry">$199</span> early bird, limited to the first <span data-num="earlyBirdSpots">15</span>)</span></li>
+            </ul>
+            <a class="btn btn--block" data-href="links.onlineApply" data-track="online_plans_apply_strong">Apply for FIT X Strong</a>
+          </article>
+        </div>
+
+        <div class="fuel">
+          <h3>FIT X Fuel · <span data-money="fuel">$60</span>/wk<small>Just after nutrition?</small></h3>
+          <ul class="dots">
+            <li>Calories and macros set for your goal</li>
+            <li>The 50-recipe macro book (high protein)</li>
+            <li>Grocery shopping guide</li>
+            <li>Weekly accountability checks</li>
+          </ul>
+          <a data-href="links.onlineApply" data-track="online_plans_ask_about_fuel">Ask about Fuel</a>
+        </div>
+        <p class="plans-note muted">Billed weekly (fortnightly on request). <span data-text="text.minTermStrongFuel">{{MIN_TERM_STRONG_FUEL}}</span>. Signature Online has a 12-week minimum.</p>
+      </div>
+    </section>
+
+    <!-- Lock In band (until doors close) -->
+    <section class="section lockband" aria-labelledby="lockband-title" data-when="before">
+      <div class="wrap">
+        <h2 id="lockband-title">The 8-Week Lock In starts <span data-text="dates.lockInStarts">Mon 11 Jan</span>.</h2>
+        <p class="lede">Join Signature Online and your entry's included. Over $5,800 in prizes, 3 winners.</p>
+        <p><b>Lock it all in:</b> pay your first 8 weeks upfront for <s><span data-money="wasOnline">$640</span></s> <b><span data-money="prepayOnline">$576</span></b> (save 10%). That's less than Strong + the Lock In (<span data-money="planLockOnline">$609</span>).</p>
+        <p class="small">12-week minimum term. Weeks 9 to 12 are billed weekly at <span data-money="signatureOnline">$80</span>, then it continues weekly.</p>
+        <div class="btn-row">
+          <a class="btn btn--ghost" data-href="links.lockIn" data-track="online_lockin_see_the_lock_in">See the Lock In</a>
+          <a class="btn" data-href="links.signatureOnlinePrepay" data-track="online_lockin_lock_it_all_in">Lock it all in</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Results -->
+    <section class="section" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Real women. Real results.</h2>
+        <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-labelledby="results-title">
+          <ul class="carousel__track" tabindex="0" aria-label="Results, use the arrow keys to move"></ul>
+          <div class="carousel__nav">
+            <button type="button" class="carousel__arrow" data-prev aria-label="Previous slide" data-track="online_results_prev">&larr;</button>
+            <div class="carousel__dots"></div>
+            <button type="button" class="carousel__arrow" data-next aria-label="Next slide" data-track="online_results_next">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Bonuses (until the bonus deadline) -->
+    <section class="section dark" aria-labelledby="bonus-title" data-bonus="before">
+      <div class="wrap">
+        <h2 id="bonus-title">Join before New Year and you also get</h2>
+        <table class="bonus-table">
+          <thead><tr><th scope="col">Bonus</th><th scope="col">Strong <span data-money="strong">$45</span></th><th scope="col">Signature Online <span data-money="signatureOnline">$80</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><b>Start Strong onboarding</b><small class="muted" style="display:block;font-weight:400">a welcome video from Loz + goal setting</small></th><td class="yes"><span aria-hidden="true">✓</span><span class="vh">Included</span></td><td class="yes"><span aria-hidden="true">✓</span><span class="vh">Included</span></td></tr>
+            <tr><th scope="row"><b>FIT X Form Library</b><small class="muted" style="display:block;font-weight:400">on-demand technique videos (deadlift, hip thrust, glutes vs quads, banded pull-up and more)</small></th><td class="yes"><span aria-hidden="true">✓</span><span class="vh">Included</span></td><td class="yes"><span aria-hidden="true">✓</span><span class="vh">Included</span></td></tr>
+            <tr><th scope="row"><b>Recipes</b><small class="muted" style="display:block;font-weight:400">from the FIT X recipe book</small></th><td>5 starter recipes</td><td>All 50</td></tr>
+            <tr><th scope="row"><b>Grocery shopping guide</b></th><td><span class="vh">Not included</span></td><td class="yes"><span aria-hidden="true">✓</span><span class="vh">Included</span></td></tr>
+            <tr data-when="before"><th scope="row"><b>8-Week Lock In entry</b><small class="muted" style="display:block;font-weight:400">(worth <span data-money="lockInEntry">$249</span>)</small></th><td>+ <span data-money="lockInEntry">$249</span></td><td>Included</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7. Meet your coach -->
+    <section class="section" aria-labelledby="coach-title">
+      <div class="wrap coach">
+        <div class="ph-box">{{LOZ_PHOTO}}</div>
+        <div>
+          <h2 id="coach-title">Meet your coach</h2>
+          <p class="lede">I'm Loz. 6+ years of experience, over 500 women trained, and in October 2026 I opened FIT X Studio in Cairns. Online coaching is the same coaching my studio members get, built for wherever you train.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+      <div class="narrow">
+        <h2 id="faq-title">FAQ</h2>
+        <div class="faq">
+          <details><summary>Do I need a gym?</summary><div class="faq__a"><p>No. Your program is built for home or gym, whatever you have.</p></div></details>
+          <details><summary>I'm a complete beginner.</summary><div class="faq__a"><p>Perfect. Every exercise has a video, and you get feedback on your form.</p></div></details>
+          <details><summary>Which plan should I pick?</summary><div class="faq__a"><p>Training only: Strong. Training and food sorted: Signature Online (best value).</p></div></details>
+          <details><summary>What app do you use?</summary><div class="faq__a"><p>The FIT X app (powered by My PT Hub).</p></div></details>
+          <details><summary>How do check-ins work?</summary><div class="faq__a"><p>Weekly accountability checks in the app. On Signature Online you can also ask for a check-in call with Loz every fortnight.</p></div></details>
+          <details><summary>Can I pay fortnightly?</summary><div class="faq__a"><p>Yes. You're billed weekly by default, and fortnightly on request.</p></div></details>
+          <details><summary>Minimum term and cancelling?</summary><div class="faq__a"><p>Signature Online: 12-week minimum (if you pay the first 8 weeks upfront, weeks 9 to 12 are billed weekly at <span data-money="signatureOnline">$80</span>). Strong and Fuel: <span data-text="text.minTermStrongFuel">{{MIN_TERM_STRONG_FUEL}}</span>. <span data-text="text.cancellationNotice">{{CANCELLATION_NOTICE}}</span></p></div></details>
+          <details><summary>Dietary requirements?</summary><div class="faq__a"><p>Tell us when you apply. (We're coaches, not dietitians. See your GP for medical conditions.)</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Final CTA -->
+    <section class="section final final--neon" aria-labelledby="final-title">
+      <div class="narrow">
+        <h2 id="final-title">Eight weeks from now you'll know exactly what to do.</h2>
+        <a class="btn" href="#plans" data-track="online_final_find_my_plan">Find my plan</a>
+        <p style="margin-top:1.25rem"><a data-href="links.igDm" data-track="online_final_dm_strong">Questions? DM <b>STRONG</b> on Instagram.</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p style="margin:0"><b>FIT X Studio</b> · 6/261-273 McCormack St, Manunda QLD 4870 · <a href="mailto:lauren@fitxstudio.com.au">lauren@fitxstudio.com.au</a></p>
+      <p style="margin:0">Message us any time. We reply within <span data-text="text.replyTime">{{REPLY_TIME}}</span>.</p>
+      <div class="footer__links">
+        <a data-href="links.instagramStudio">@fitx.studio.au</a>
+        <a data-href="links.instagramBrand">@fitx.au</a>
+        <a data-href="links.terms">Terms</a>
+        <a data-href="links.privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sticky-cta">
+    <a class="btn" href="#plans" data-track="online_sticky_find_my_plan">Find my plan</a>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="page.js"></script>
+  <script src="../shared.js"></script>
+</body>
+</html>
