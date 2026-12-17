@@ -1,32 +1,31 @@
-# Putting the campaign pages on fitxstudio.com.au
+# Putting the campaign pages live
 
-For Liam. About 15 minutes of clicking. Free.
+The Lock In, Signature and Online pages are on Netlify (project **fitx-pages**, set up 17 Dec):
 
-The goal: **fitxstudio.com.au/lockin**, **/signature** and **/online** show the new campaign pages, and every other page of fitxstudio.com.au keeps showing the current Square site, exactly as it does today. Email is not touched.
+- https://fitx-pages.netlify.app/lockin/
+- https://fitx-pages.netlify.app/signature/
+- https://fitx-pages.netlify.app/online/
 
-How it works: the web address moves from Square to Netlify. Netlify serves the three campaign pages itself and passes every other address through to the Square site behind the scenes (its own address is `fit-x-studio-108881.square.site`). This is set in `landing-pages/_redirects`.
+Anything else on that address sends visitors to www.fitxstudio.com.au. Search engines are told not to list the pages until launch (`_headers`). To upload changes, ask Claude (it zips `landing-pages/` and sends it to Netlify with the saved access token).
 
-## 1. Netlify (done 17 Dec)
+## Why not fitxstudio.com.au/lockin straight away
 
-Claude created the Netlify project **fitx-pages** with Liam's access token and uploaded the pages. Test address: `https://fitx-pages.netlify.app`. To upload changes later, ask Claude (it zips `landing-pages/` and sends it to Netlify), or drag the `landing-pages` folder onto the project's **Deploys** page in Netlify.
+fitxstudio.com.au points at Square, and Square Online can't hold these pages or redirect a page to another website (its redirects only go to its own pages). Passing Square through Netlify was tested on 17 Dec and doesn't work: the Square site sends every visitor back to www.fitxstudio.com.au, which would loop forever once the address points at Netlify.
 
-New Netlify accounts switch on **Netlify login protection**, which hides the site behind a Netlify sign-in. It has to be off for the public: **fitx-pages → Project configuration → Access & security → Visitor access → Netlify login protection → Disable**.
+So the exact address fitxstudio.com.au/lockin needs the whole website off Square, either by launching the new FIT X site (see `/GO-LIVE.md`, with the open items cleared) or by detaching the domain in Square, which risks the Square shop and checkout.
 
-## 2. Connect fitxstudio.com.au (only after Claude and Lauren say go)
+## Option A: go.fitxstudio.com.au (same domain, Square untouched)
 
-The button links on the pages need to be filled in first, or visitors will see empty buttons.
+1. Claude adds `go.fitxstudio.com.au` to the Netlify project.
+2. Liam signs in at register.com → the domain → DNS settings, and **adds one record** (doesn't change any):
+   - Type **CNAME**, host **go**, points to **fitx-pages.netlify.app**
+3. Within about an hour the pages are at go.fitxstudio.com.au/lockin, /signature and /online, with HTTPS. Everything else (the Square site, email) is untouched.
 
-1. In Netlify: **Domain management → Add a domain →** `fitxstudio.com.au`. Netlify adds `www.fitxstudio.com.au` too. When it offers Netlify DNS, **skip it** (keep DNS at Register.com).
-2. Sign in at register.com → the domain → DNS settings. Change only two records:
-   - `fitxstudio.com.au` (shown as `@` or blank) **A record**: `199.34.228.165` → the IP Netlify shows (usually `75.2.60.5`)
-   - `www` **CNAME**: `fitxstudio.com.au` → `fitx-pages.netlify.app`
-3. **Leave every MX and TXT record exactly as it is** (that's Lauren's Google email).
-4. Within about an hour: Netlify shows green ticks and turns on HTTPS by itself.
+Undo: delete that one CNAME record.
 
-## Undo
+When the new main site launches on Netlify, fitxstudio.com.au/lockin will work too, and go.fitxstudio.com.au can redirect there so old links keep working.
 
-Put the A record back to `199.34.228.165` and the www CNAME back to `fitxstudio.com.au`. The Square site is back exactly as before.
+## Before launch
 
-## Later
-
-When the new main site is ready, the same Netlify project can switch to the full site (see `/GO-LIVE.md`), and the campaign pages come with it.
+- The button links in each page's `config.js` (join, pay, waitlist, Instagram DM) must be filled in, or the buttons go nowhere.
+- Delete the `X-Robots-Tag` blocks in `_headers` so Google can list the pages.

@@ -1,7 +1,5 @@
-# fitxstudio.com.au on Netlify, while the main site is still on Square.
-# /lockin, /signature and /online are real files here, so Netlify serves them first.
-# Every other address is passed through, behind the scenes, to the Square site,
-# so visitors still see the current website at fitxstudio.com.au.
-/README.md   /lockin/   301
-/GO-LIVE.md  /lockin/   301
-/*           https://fit-x-studio-108881.square.site/:splat   200
+# Campaign pages site. /lockin, /signature and /online are real files here.
+# Anything else goes to the main website.
+/README.md   /lockin/                          301
+/GO-LIVE.md  /lockin/                          301
+/*           https://www.fitxstudio.com.au/    302
