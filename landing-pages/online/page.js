@@ -9,7 +9,7 @@
     if (s.screenshot) return `<li class="carousel__slide result"><img src="${esc(s.screenshot)}" alt="${esc(s.alt || '')}" loading="lazy"></li>`;
     return `<li class="carousel__slide result">
       ${s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.alt || '')}" loading="lazy">` : ''}
-      <div class="result__body"><p class="result__res">${esc(s.result)}</p><blockquote>"${esc(s.quote)}"</blockquote><p class="result__name">${esc(s.name)}</p></div>
+      <div class="result__body">${s.result ? `<p class="result__res">${esc(s.result)}</p>` : ''}<blockquote>“${esc(s.quote)}”</blockquote><p class="result__name">${esc(s.name)}</p></div>
     </li>`;
   }).join('');
 })();

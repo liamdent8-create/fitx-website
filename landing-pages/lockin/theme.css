@@ -31,10 +31,8 @@
 .cherry .btn--ghost { background: transparent; color: var(--bone); border-color: var(--bone); }
 .cherry .btn--ghost:hover { background: rgba(250, 246, 246, 0.12); }
 
-/* Hero: tall condensed type, second line outlined */
+/* Hero: tall condensed block letters */
 .hero h1 { font-size: clamp(4.25rem, 2rem + 11vw, 8.5rem); line-height: 0.9; }
-.hero .hl--2 { color: transparent; -webkit-text-stroke: 2px var(--bone); }
-@media (min-width: 60rem) { .hero .hl--2 { -webkit-text-stroke-width: 2.5px; } }
 .hero__sub { font-size: clamp(1.15rem, 1rem + 0.7vw, 1.4rem); font-weight: 600; margin: 0; }
 
 /* Early-bird bar */
@@ -56,35 +54,34 @@
 .panel { background: #fff; border: 1px solid var(--blush); border-radius: 1.4rem; padding: clamp(1.1rem, 0.6rem + 2vw, 2.1rem); }
 .panel .seg { background: #fbeded; border-color: transparent; margin-bottom: 1.5rem; }
 .panel .seg button { color: var(--ink); }
+.panel .seg button[aria-pressed="true"] { color: var(--bone); }
 .panel__note { margin-top: 1.25rem; }
 .panel__dm { margin: 1rem 0 0; text-align: center; }
 
-/* Two offer cards and a small VS */
-.offers { display: grid; gap: 0.75rem; align-items: stretch; }
-@media (min-width: 52rem) { .offers { grid-template-columns: 1fr 4rem 1fr; } }
-.vs { display: grid; place-items: center; font: 400 1.6rem/1 var(--font-display); color: #a77; }
-.offer { display: flex; flex-direction: column; border: 1.5px solid var(--blush); border-radius: 1.25rem; padding: 1.5rem; text-align: center; background: #fff; }
-.offer--rec { border: 3px solid var(--cherry); background: #fff9f9; padding: 0; overflow: hidden; }
-.offer--rec .offer__in { padding: 1.4rem 1.5rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
-.ribbon { background: var(--cherry); color: var(--bone); padding: 1rem 1rem 0.9rem; }
-.ribbon b { display: block; font: 400 clamp(1.7rem, 1.2rem + 1.8vw, 2.4rem)/1 var(--font-display); text-transform: uppercase; }
-.ribbon small { display: block; margin-top: 0.4rem; font-size: 0.82rem; }
-.offer h3 { font: 400 clamp(1.5rem, 1.2rem + 1vw, 1.9rem)/1.05 var(--font-display); text-transform: uppercase; margin: 0 0 0.3rem; }
-.offer__wk { font-weight: 700; margin-bottom: 0.6rem; }
-.offer__incl { color: #12703a; font-weight: 700; }
-.offer__tot { margin: 1rem 0; padding: 0.9rem; border-radius: 0.8rem; background: #f5eaea; }
-.offer__tot small { display: block; font-size: 0.8rem; color: var(--muted); }
-.offer__tot > span { display: block; font: 400 clamp(2.6rem, 2rem + 2vw, 3.2rem)/1.05 var(--font-display); color: var(--cherry); }
-.offer .btn { margin-top: auto; align-self: center; }
-.offer__alt { display: inline-block; margin-top: 0.6rem; font-size: 0.85rem; padding-block: 0.4rem; }
-.offer .btn--outline { background: transparent; color: var(--ink); border-color: var(--ink); }
-.offer .btn--outline:hover { background: rgba(20, 16, 16, 0.06); }
+/* Two receipts side by side: plan + challenge first, Signature second */
+.rcpts { display: grid; gap: 1rem; align-items: stretch; }
+@media (min-width: 52rem) { .rcpts { grid-template-columns: 1fr 1fr; gap: 1.25rem; } }
+.rcpt { display: flex; flex-direction: column; border: 1.5px solid var(--blush); border-radius: 1.25rem; padding: 1.4rem 1.25rem 1.5rem; background: #fff; }
+.rcpt--rec { border: 3px solid var(--cherry); background: #fff9f9; }
+.rcpt__tag { align-self: flex-start; margin: 0 0 0.7rem; padding: 0.3rem 0.7rem; border-radius: 999px; background: var(--cherry); color: var(--bone); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.rcpt h3 { font: 400 clamp(1.5rem, 1.2rem + 1vw, 1.9rem)/1.05 var(--font-display); text-transform: uppercase; margin: 0 0 0.9rem; }
+.rcpt__rows { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; }
+.rcpt__rows li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px dashed #d9bcbc; }
+.rcpt__rows b { white-space: nowrap; }
+.rcpt__no b { color: var(--muted); font-weight: 600; }
+.rcpt__yes b { color: #12703a; }
+.rcpt__tot { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0.9rem 0 1.25rem; padding-top: 0.2rem; font-weight: 800; }
+.rcpt__tot b { font: 400 clamp(2.4rem, 1.9rem + 2vw, 3rem)/1 var(--font-display); color: var(--cherry); }
+.rcpt__eb { margin: -1rem 0 1.25rem; text-align: right; font-size: 0.85rem; color: var(--muted); }
+.rcpt .btn { margin-top: auto; align-self: stretch; text-align: center; }
+.rcpt .btn--outline { background: transparent; color: var(--ink); border-color: var(--ink); }
+.rcpt .btn--outline:hover { background: rgba(20, 16, 16, 0.06); }
+.rcpt__alt { align-self: center; margin-top: 0.6rem; font-size: 0.85rem; padding-block: 0.4rem; }
+.diff { margin: 1rem 0 0; padding: 1rem 1.25rem; border-radius: 1rem; background: var(--ink); color: var(--bone); text-align: center; font-size: 1.05rem; }
+.diff b { font: 400 1.6rem/1 var(--font-display); color: #ffd5d5; }
 
-/* Included cards and points */
+/* Included cards */
 .gets .card h3 { color: var(--cherry); }
-.points { width: 100%; max-width: 34rem; border-collapse: collapse; background: #fff; margin-top: 1rem; }
-.points th, .points td { padding: 0.7rem 0.75rem; border-bottom: 1px solid var(--blush); text-align: left; }
-.points td:last-child, .points th:last-child { text-align: right; }
 
 /* Prizes */
 .prize-cards { display: grid; gap: 1rem; align-items: start; }
@@ -100,9 +97,7 @@
 .prize dd { margin: 0; font-weight: 700; white-space: nowrap; text-align: right; }
 
 /* Padlock */
-.lock { display: grid; gap: 2rem; align-items: center; }
-@media (min-width: 60rem) { .lock { grid-template-columns: 1fr 1fr; } }
-.lock .ph-box { color: var(--cherry); min-height: 16rem; }
+.lock { max-width: 44rem; margin-inline: auto; text-align: center; }
 
 /* Proof */
 .stats { display: grid; gap: 1rem; }
@@ -113,7 +108,10 @@
 @media (min-width: 60rem) { .proof-grid { grid-template-columns: 1fr 1fr; } }
 .proof-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 60%; border-radius: 1.25rem; }
 .testimonials { display: grid; gap: 1rem; }
-.testimonial { border: 1px solid #3a2a2a; border-radius: 1.25rem; padding: 1.25rem; min-height: 7rem; }
+.testimonial { margin: 0; border: 1px solid #3a2a2a; border-radius: 1.25rem; padding: 1.25rem 1.4rem; }
+.testimonial blockquote { margin: 0; }
+.testimonial p { margin: 0; font-size: 1rem; line-height: 1.55; }
+.testimonial figcaption { margin-top: 0.75rem; font-size: 0.85rem; font-weight: 700; color: var(--band-muted); }
 
 /* Final */
 .final h2 { font-size: clamp(2.6rem, 1.6rem + 4.5vw, 4.6rem); }

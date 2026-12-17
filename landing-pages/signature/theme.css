@@ -41,8 +41,7 @@ body { background: var(--sig-pink); }
   display: inline-block; margin-top: 1.25rem; padding: 0.6rem 1rem; border-radius: 999px;
   background: #fff; color: var(--ink); font-weight: 700; font-size: 0.9rem; border: 2px solid var(--sig-red);
 }
-.hero__media img { border-radius: 999px 999px var(--radius) var(--radius); aspect-ratio: 4 / 5; border: 6px solid #fff; object-position: 40% 15%; }
-@media (min-width: 60rem) { .hero__media img { aspect-ratio: 4 / 5; } }
+.hero__media img, .hero__media video { width: 100%; border-radius: var(--radius); aspect-ratio: 1 / 1; object-fit: cover; border: 6px solid #fff; object-position: 40% 20%; }
 
 /* Coach Loz quote band */
 .quote { background: var(--cream); }
@@ -75,15 +74,6 @@ body { background: var(--sig-pink); }
   box-shadow: 0.25rem 0.25rem 0 var(--ink);
 }
 
-/* Doing the Lock In? tiles */
-.tiles { display: grid; gap: 1rem; margin: 1.5rem 0; }
-@media (min-width: 48rem) { .tiles { grid-template-columns: 1fr 1fr; } }
-.tile { border-radius: 1.5rem; padding: 1.75rem 1.5rem; }
-.tile--red { background: var(--sig-red); color: #fff; }
-.tile--cream { background: var(--cream); color: var(--ink); }
-.tile__label { font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; margin: 0 0 0.4rem; }
-.tile__big { font: 400 clamp(3rem, 2rem + 4vw, 4.8rem)/0.95 var(--font-display); text-transform: uppercase; margin: 0 0 0.75rem; }
-.tile--cream .tile__big { color: var(--sig-red); }
 
 /* Recipe peek */
 .recipes { display: flex; gap: 0.9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.75rem; margin-top: 1.5rem; }
@@ -104,8 +94,8 @@ body { background: var(--sig-pink); }
 .price .btn { margin-top: 1.25rem; }
 .price-dm { text-align: center; margin-top: 1rem; }
 
-.lockall { background: var(--cream); border-radius: 1.5rem; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); margin-top: 2.5rem; }
-.lockall h3 { font: 400 clamp(2.2rem, 1.6rem + 2.5vw, 3.4rem)/1 var(--font-display); color: var(--sig-red); text-transform: uppercase; margin: 0 0 0.75rem; }
+.lockall { background: var(--cream); border-radius: 1.5rem; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+.lockall h2 { font: 400 clamp(2.2rem, 1.6rem + 2.5vw, 3.4rem)/1 var(--font-display); color: var(--sig-red); text-transform: uppercase; margin: 0 0 0.75rem; }
 .lockall s { color: var(--muted); }
 .lockall .prices { font-weight: 800; font-size: 1.15rem; }
 

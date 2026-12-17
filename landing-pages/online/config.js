@@ -6,8 +6,8 @@ window.PAGE_CONFIG = {
 
   analytics: { metaPixelId: '{{META_PIXEL_ID}}', ga4Id: '{{GA4_ID}}' },
 
-  // The Lock In band and Lock In lines show until doors close: Sun 10 Jan 2027, 8pm Brisbane time.
-  deadline: '2027-01-10T20:00:00+10:00',
+  // The Lock In band shows until doors close: Sat 9 Jan 2027, 12pm Brisbane time.
+  deadline: '2027-01-09T12:00:00+10:00',
   earlyBirdOpen: true,
 
   // The Bonuses section hides after this moment. Use the format 2026-12-31T23:59:00+10:00
@@ -26,7 +26,7 @@ window.PAGE_CONFIG = {
   },
 
   dates: {
-    doorsClose: 'Sun 10 Jan',
+    doorsClose: 'Sat 9 Jan, 12pm',
     lockInStarts: 'Mon 11 Jan',
   },
 
@@ -48,18 +48,20 @@ window.PAGE_CONFIG = {
   },
 
   text: {
-    setupTime: '{{SETUP_TIME}}',
-    newBlockEvery: '{{NEW_BLOCK_EVERY_X_WEEKS}}',
-    minTermStrongFuel: '{{MIN_TERM_STRONG_FUEL}}',
-    cancellationNotice: '{{CANCELLATION_NOTICE}}',
-    replyTime: '{{REPLY_TIME}}',
+    setupTime: 'New clients start every Monday.',
+    newBlockStrong: 'A new training block every 6 weeks',
+    newBlockSignature: 'A new training block every 4 weeks',
+    minTerm: '12 week minimum on all plans',
+    cancellationNotice: "Cancellation requires 4 weeks' notice.",
+    replyTime: 'an hour',
   },
 
   // Results slider: any number of slides. Only real results with consent, no before/after photos.
-  // A result card: { name: 'Sam', quote: '…', result: '…', photo: '../assets/photos/….webp', alt: '…' }
+  // A quote card:  { name: 'Client of Coach Loz', quote: '…' } (add result: '…' for a headline, photo + alt for a photo)
   // A screenshot:  { screenshot: '../assets/photos/….webp', alt: 'Check-in message from …' }
   slides: [
-    { placeholder: '{{RESULT_SLIDE_1}}' }, { placeholder: '{{RESULT_SLIDE_2}}' }, { placeholder: '{{RESULT_SLIDE_3}}' },
-    { placeholder: '{{RESULT_SLIDE_4}}' }, { placeholder: '{{RESULT_SLIDE_5}}' }, { placeholder: '{{RESULT_SLIDE_6}}' },
+    { name: 'Client of Coach Loz', quote: "Loz is truly one of the best coaches I've ever worked with. She is so knowledgeable, truly personalised her programmes for your goals (and if you put in the work you GET the results you want!) and has the most amazing energy. With Loz I've achieved more than I ever thought possible with strength, physique and mindset / confidence." },
+    { name: 'Client of Coach Loz', quote: "Choosing Lauren as my personal trainer was the best decision I ever made. She goes above and beyond to tailor workouts to your specific goals and abilities. Her personalised approach, deep knowledge, and unwavering support have made a huge difference in my fitness journey. She pushes me to reach my full potential while making sure I stay motivated and confident along the way. She genuinely cares about her clients' success, and it shows in every session." },
+    { name: 'FIT X Studio member', quote: "Thoroughly enjoyed my first class today. I felt very welcomed and supported for someone who is a little bit older. It was amazing, thank you." },
   ],
 };

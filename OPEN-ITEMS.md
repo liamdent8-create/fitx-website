@@ -58,16 +58,19 @@ Every `[[NEEDS LAUREN: …]]` on the site is listed here. Nothing goes live unti
 | 69 | **DM keyword is now TRIAL on the website** (was LIFT). Set the ManyChat trigger on @fitx.studio.au to TRIAL, or keep LIFT working as well, so people who DM the new word get the reply | ManyChat | Lauren | Open |
 | 70 | **Landing pages: where will they be hosted?** (/lockin, /signature, /online). Your prompt says the main site is on Square Online, but the new site is built for Netlify. Nothing is deployed yet | Landing pages | Lauren / Liam | Open |
 | 71 | **Landing page links:** STUDIO_JOIN, SIGNATURE_STUDIO, SIGNATURE_PREPAY, SIGNATURE_ONLINE_PREPAY, ONLINE_APPLY, SIGNATURE_UPGRADE, SIGNATURE_ONLINE_UPGRADE, CHALLENGE_FEE, WAITLIST, IG_DM, TERMS, PRIVACY. Fill in each page's config.js | Landing pages | Lauren | Open |
-| 72 | **Lock In page text:** MIN_TERM_OTHER_PLANS, SCAN_LOCATION, points per action (PTS ×4), prize values for the meals and physio packs, WEEK0_DATES, BLOCK2_DATE, FINALE_DATE, MIN_AGE, PADLOCK_PHOTO, TESTIMONIAL_1–3, and confirm the body scan and events are in Cairns | Landing pages | Lauren | Open |
-| 73 | **Signature page text:** RECIPE_PHOTOS (real photos from the book), LOZ_ANSWER (track every bite?), CANCELLATION_NOTICE | Landing pages | Lauren | Open |
-| 74 | **Online page text:** SETUP_TIME, NEW_BLOCK_EVERY_X_WEEKS, MIN_TERM_STRONG_FUEL, BONUS_DEADLINE, RESULT_SLIDE_1–6, LOZ_PHOTO, CANCELLATION_NOTICE | Landing pages | Lauren | Open |
-| 75 | **All three pages:** META_PIXEL_ID, GA4_ID, REPLY_TIME. ManyChat keywords LOCKIN, SIGNATURE and STRONG need replies set up | Landing pages | Lauren | Open |
-| 76 | **Lock In maths with the early bird:** the "$15 more" and "$33 less" ribbons use the $249 entry. With the $199 early bird, Premium + Lock In is $799 (Signature is $65 more) and Strong + Lock In is $559 (Signature Online is $17 more). Keep the ribbons as they are, or reword them while early bird is open? | Landing pages | Lauren | Open |
-| 77 | **Most Improved pack:** items add to $1,111, the copy says $1,100. Which is right? | Landing pages | Lauren | Open |
+| 72 | **Lock In page:** only the week 0, block 2 and finale dates are left (the timeline now says "Week 0", "Halfway" and "The last week" instead). Physio starter pack is set at $100 in all three prize packs (you gave $100 for Most Locked In). Pack values are now added up from the items: $3,046, $2,076 and $1,211, total about $6,333, so "Over $5,800 in prizes" is still true. Want it changed to "Over $6,300"? | Landing pages | Lauren | Open |
+| 73 | **Signature page:** RECIPE_PHOTOS (real photos from the book). Hero video: share the Drive video "SIGNATURE PACKAGE" as "Anyone with the link" (or send a copy under 10MB) so it can become the hero loop. Final line now reads "BECAUSE YOU DO..." (your "..." comment): confirm that's what you meant | Landing pages | Lauren | Open |
+| 74 | **Online page:** BONUS_DEADLINE (bonuses show until it's set). Check ins: the FAQ now says Strong fortnightly and Signature Online weekly (your comment), but the Signature Online card still says "Optional fortnightly check in call with Coach Loz". Keep both, or change the card? | Landing pages | Lauren | Open |
+| 75 | **All three pages:** META_PIXEL_ID, GA4_ID. ManyChat keyword replies for LOCKIN and STRONG (Signature now says "DM us") | Landing pages | Lauren | Open |
+| 78 | **Before/after photos (7 sent 17 Dec):** not used. Your brand file, copy pack and Meta's ad rules all rule out before/after images, and one is posed in a way Meta would likely reject. If you want them used, written consent from each woman is needed first. The results slider uses your three written testimonials instead | Landing pages | Lauren | Open |
+| 79 | **Testimonials:** the three you sent are shown without names ("Client of Coach Loz", "FIT X Studio member"). Confirm each person is happy to be quoted. Emoji dropped, and "As a personal trainer, she" trimmed to "She" in the second one | Landing pages | Lauren | Open |
+| 80 | **Lock it all in on Signature** now hides when doors close (it's framed as "Doing the Lock In Challenge?"). Should the 10% upfront offer stay on after the challenge starts? | Landing pages | Lauren | Open |
 
 ## Closed
 | Item | Resolution | Date |
 |---|---|---|
+| 76. Lock In early bird maths | Receipts show the early bird total under each plan. The difference strip uses early bird numbers while it's open ($65 / $17) and the full numbers after ($15 / $33 less) | 2026-12-17 |
+| 77. Most Improved pack value | Now added up from the items ($1,211 with the $100 physio pack) | 2026-12-17 |
 | Membership tier inclusions | From Membership Agreement v2.0 section 1 | 2026-10-20 |
 | Studio prices | Fee Schedule v2.0 standard rates. Foundation rates not used | 2026-10-20 |
 | Front-door offer | Option A: 2-week unlimited trial $89, then Premium $75/week | 2026-10-20 |

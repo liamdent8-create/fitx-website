@@ -7,9 +7,9 @@ window.PAGE_CONFIG = {
 
   analytics: { metaPixelId: '{{META_PIXEL_ID}}', ga4Id: '{{GA4_ID}}' },
 
-  // The "Doing the Lock In?" section, the Lock In badge and the Lock In timeline step
-  // show until doors close: Sun 10 Jan 2027, 8pm Brisbane time.
-  deadline: '2027-01-10T20:00:00+10:00',
+  // The "Lock it all in" section, the Lock In badge and the Lock In timeline step
+  // show until doors close: Sat 9 Jan 2027, 12pm Brisbane time.
+  deadline: '2027-01-09T12:00:00+10:00',
   earlyBirdOpen: true,
 
   prices: {
@@ -27,7 +27,7 @@ window.PAGE_CONFIG = {
   },
 
   dates: {
-    doorsClose: 'Sun 10 Jan',
+    doorsClose: 'Sat 9 Jan, 12pm',
     lockInStarts: 'Mon 11 Jan',
   },
 
@@ -51,9 +51,9 @@ window.PAGE_CONFIG = {
   },
 
   text: {
-    lozAnswer: '{{LOZ_ANSWER}}',
-    cancellationNotice: '{{CANCELLATION_NOTICE}}',
-    replyTime: '{{REPLY_TIME}}',
+    lozAnswer: 'We have created a recipe book with your meals already tracked to remove the guesswork and help educate you with your tracking.',
+    cancellationNotice: "Cancellation requires 4 weeks' notice.",
+    replyTime: 'an hour',
   },
 
   // Recipe peek: add real photos from the recipe book here, e.g. { name: 'Butter Chicken', src: '../assets/photos/recipe-butter-chicken.webp' }

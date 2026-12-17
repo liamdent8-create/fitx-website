@@ -24,12 +24,14 @@
   if (p.signatureStudio) {
     d.wasStudio = p.signatureStudio * wk;
     d.prepayStudio = Math.round(d.wasStudio * keep);
+    d.prepayStudioOff = d.wasStudio - d.prepayStudio;
     d.minStudioWeekly = p.signatureStudio * p.minTermWeeks;
     d.minStudioUpfront = d.prepayStudio + p.signatureStudio * (p.minTermWeeks - wk);
   }
   if (p.signatureOnline) {
     d.wasOnline = p.signatureOnline * wk;
     d.prepayOnline = Math.round(d.wasOnline * keep);
+    d.prepayOnlineOff = d.wasOnline - d.prepayOnline;
     d.minOnlineWeekly = p.signatureOnline * p.minTermWeeks;
     d.minOnlineUpfront = d.prepayOnline + p.signatureOnline * (p.minTermWeeks - wk);
   }
@@ -37,11 +39,15 @@
     d.planLockStudio = p.premium * wk + p.lockInEntry;
     d.planLockStudioEarly = p.premium * wk + p.earlyBirdEntry;
     d.studioMore = d.prepayStudio - d.planLockStudio;
+    d.studioMoreEarly = d.prepayStudio - d.planLockStudioEarly;
+    d.premiumWeeks = p.premium * wk;
   }
   if (p.strong && p.lockInEntry) {
     d.planLockOnline = p.strong * wk + p.lockInEntry;
     d.planLockOnlineEarly = p.strong * wk + p.earlyBirdEntry;
     d.onlineLess = d.planLockOnline - d.prepayOnline;
+    d.onlineMoreEarly = d.prepayOnline - d.planLockOnlineEarly;
+    d.strongWeeks = p.strong * wk;
   }
   if (p.premium && p.nutrition) { d.girlStudioSum = p.premium + p.nutrition; d.girlStudioSave = d.girlStudioSum - p.signatureStudio; }
   if (p.strong && p.fuel) { d.girlOnlineSum = p.strong + p.fuel; d.girlOnlineSave = d.girlOnlineSum - p.signatureOnline; }
