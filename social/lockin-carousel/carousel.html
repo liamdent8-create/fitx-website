@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800;900&display=swap">
+<style>
+:root{--cherry:#8e0d0d;--deep:#6e0a0a;--bone:#faf6f6;--ink:#141010;--blush:#e8d0d0;--muted:#5c5050}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#333;font-family:Inter,sans-serif;display:grid;gap:40px;padding:40px;justify-content:center}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bone);color:var(--ink);padding:90px 84px}
+.dark{background:var(--ink);color:var(--bone)}
+.red{background:var(--cherry);color:var(--bone)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.shade::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,16,16,.35) 0%,rgba(20,16,16,.15) 35%,rgba(20,16,16,.85) 70%,rgba(20,16,16,.96) 100%)}
+.in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+.logo{width:150px;height:auto}
+.top{display:flex;justify-content:space-between;align-items:center}
+.n{font-weight:800;font-size:26px;letter-spacing:.08em;opacity:.75}
+.eyebrow{font-weight:800;font-size:28px;letter-spacing:.12em;text-transform:uppercase}
+.big{font-family:Anton,sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+h1.big{font-size:205px}
+h2.big{font-size:118px}
+.lead{font-size:42px;font-weight:700;line-height:1.25}
+.body{font-size:34px;line-height:1.4}
+.pill{display:inline-block;background:var(--cherry);color:var(--bone);font-weight:800;font-size:32px;padding:18px 30px;border-radius:999px}
+.pill--bone{background:var(--bone);color:var(--cherry)}
+.swipe{font-weight:800;font-size:32px;letter-spacing:.06em}
+.list{list-style:none;display:grid;gap:42px}
+.list li{display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:start}
+.tick{width:64px;height:64px;border-radius:50%;background:var(--cherry);color:var(--bone);display:grid;place-items:center;font-weight:900;font-size:32px}
+.list b{display:block;font-size:40px;font-weight:800;line-height:1.15}
+.list span{display:block;font-size:30px;color:var(--muted);line-height:1.3;margin-top:4px}
+.prize{background:var(--bone);color:var(--ink);border-radius:28px;padding:34px 40px;display:grid;grid-template-columns:1fr auto;gap:6px 30px;align-items:center}
+.prize h3{font-family:Anton,sans-serif;font-weight:400;font-size:58px;line-height:1;color:var(--cherry)}
+.prize .cash{font-family:Anton,sans-serif;font-size:76px;line-height:1;grid-row:span 2}
+.prize .cash small{display:block;font-family:Inter;font-size:22px;font-weight:800;letter-spacing:.1em;text-align:right;color:var(--muted)}
+.prize p{font-size:27px;line-height:1.3;color:var(--muted)}
+.faq{display:grid;gap:54px}
+.faq h3{font-size:44px;font-weight:900;line-height:1.15}
+.faq p{font-size:32px;line-height:1.38;margin-top:8px;color:var(--muted)}
+.faq p b{color:var(--cherry)}
+.stat{display:grid;gap:6px}
+.stat b{font-family:Anton,sans-serif;font-weight:400;font-size:150px;line-height:1}
+.stat span{font-size:34px;font-weight:600;line-height:1.3;max-width:820px}
+.tl{list-style:none;position:relative;display:grid;gap:30px;padding-left:64px}
+.tl::before{content:'';position:absolute;left:17px;top:12px;bottom:12px;width:4px;background:var(--blush)}
+.tl li{position:relative}
+.tl li::before{content:'';position:absolute;left:-64px;top:6px;width:38px;height:38px;border-radius:50%;background:var(--cherry);border:6px solid var(--bone);box-shadow:0 0 0 3px var(--cherry)}
+.tl b{display:block;font-size:38px;font-weight:900}
+.tl span{display:block;font-size:30px;line-height:1.35;color:var(--muted)}
+.price{display:grid;gap:40px}
+.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid rgba(250,246,246,.25);padding-bottom:20px;gap:30px}
+.row span{font-size:38px;font-weight:700;line-height:1.25}
+.row b{font-family:Anton,sans-serif;font-weight:400;font-size:84px;line-height:1;white-space:nowrap}
+.small{font-size:26px;line-height:1.35;opacity:.8}
+.lock{width:120px}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="s dark shade" id="s1">
+  <img class="bg" src="../../landing-pages/assets/photos/IMG_6436.webp" alt="" style="object-position:50% 25%">
+  <div class="in">
+    <div class="top"><img class="logo" src="../../landing-pages/assets/logo/fitx-logo-white.png" alt=""><span class="n">1/8</span></div>
+    <div style="margin-top:auto">
+      <p class="eyebrow" style="margin-bottom:26px">The 8 Week Lock In · Starts Mon 11 Jan</p>
+      <h1 class="big">Turn up.<br>Lock in.<br><span style="color:#ff5a5a">Win.</span></h1>
+      <p class="lead" style="margin-top:34px">8 weeks. 3 winners. Over $5,800 in prizes.</p>
+      <p class="swipe" style="margin-top:40px">SWIPE →</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 WHAT YOU GET -->
+<section class="s" id="s2">
+  <div class="in">
+    <div class="top"><p class="eyebrow" style="color:var(--cherry)">Included</p><span class="n">2/8</span></div>
+    <h2 class="big" style="margin:30px 0 70px">Everyone who<br>locks in gets</h2>
+    <ul class="list">
+      <li><i class="tick">✓</i><div><b>Free body scan with ASN.</b><span>Before and after. Earlville, Cairns.</span></div></li>
+      <li><i class="tick">✓</i><div><b>Exclusive access to our training app.</b><span>Log your PBs, progress, workouts and the habits we set for your goal.</span></div></li>
+      <li><i class="tick">✓</i><div><b>Two training blocks.</b><span>Programmed across the 8 weeks.</span></div></li>
+      <li><i class="tick">✓</i><div><b>Weekly challenges.</b><span>Worth bonus points.</span></div></li>
+      <li><i class="tick">✓</i><div><b>A leaderboard, updated weekly.</b><span>Points for workouts, classes, steps, habits and challenges.</span></div></li>
+      <li><i class="tick">✓</i><div><b>Your own padlock.</b><span>On the wall on day one. Off on the last day.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3 PRIZES -->
+<section class="s red" id="s3">
+  <div class="in">
+    <div class="top"><p class="eyebrow">The prizes</p><span class="n">3/8</span></div>
+    <h2 class="big" style="margin:30px 0 22px">3 winners.<br>Over $5,800<br>in prizes.</h2>
+    <p class="lead" style="margin-bottom:40px">$2,400 cash. Locking in looks different for everyone, so there are three ways to win.</p>
+    <div style="display:grid;gap:20px">
+      <div class="prize"><h3>Most Locked In</h3><div class="cash">$1,000<small>CASH</small></div><p>Top of the leaderboard at the end of the 8 weeks.</p></div>
+      <div class="prize"><h3>Biggest Transformation</h3><div class="cash">$800<small>CASH</small></div><p>Your goal, your transformation: muscle, strength or fat loss.</p></div>
+      <div class="prize"><h3>Most Improved</h3><div class="cash">$600<small>CASH</small></div><p>The biggest shift, in your head or your body.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 PADLOCK -->
+<section class="s dark shade" id="s4">
+  <img class="bg" src="../../landing-pages/assets/photos/IMG_6434.webp" alt="" style="object-position:50% 20%">
+  <div class="in">
+    <div class="top"><p class="eyebrow">The padlock</p><span class="n">4/8</span></div>
+    <div style="margin-top:auto">
+      <h2 class="big" style="margin-bottom:34px">When we say<br>lock in,<br>we mean it.</h2>
+      <p class="body" style="font-size:38px">On day one you get a padlock with your name on it. It goes on our wall. Eight weeks later, you unlock it. Because a promise you can hold is harder to break.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 IS IT FOR ME -->
+<section class="s" id="s5">
+  <div class="in">
+    <div class="top"><p class="eyebrow" style="color:var(--cherry)">Is it for me?</p><span class="n">5/8</span></div>
+    <h2 class="big" style="margin:30px 0 56px">Your questions.</h2>
+    <div class="faq">
+      <div><h3>Do I need to be fit already?</h3><p><b>No.</b> The biggest cash prize goes to whoever tops the leaderboard, and points come from doing the work, not from how fit you started.</p></div>
+      <div><h3>Is this a weight loss comp?</h3><p><b>No.</b> You choose your goal: more muscle, more toned, stronger or leaner. We judge progress toward your goal.</p></div>
+      <div><h3>Can I do it online or outside Cairns?</h3><p><b>Yes,</b> on a FIT X online plan. The ASN body scan is in Earlville, Cairns.</p></div>
+      <div><h3>What if I miss a week?</h3><p>You'll hear from us. That's the point.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 PROOF -->
+<section class="s dark shade" id="s6">
+  <img class="bg" src="../../landing-pages/assets/photos/IMG_6440.webp" alt="" style="object-position:50% 15%">
+  <div class="in">
+    <div class="top"><img class="logo" src="../../landing-pages/assets/logo/fitx-logo-white.png" alt=""><span class="n">6/8</span></div>
+    <div style="margin-top:auto;display:grid;gap:34px">
+      <div class="stat"><b>1,600+</b><span>sessions trained since we opened in October</span></div>
+      <div class="stat"><b>60+</b><span>women training twice a week or more, every week since November</span></div>
+      <p class="lead" style="color:#ff8a8a">No special formula. They just kept turning up.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 TIMELINE -->
+<section class="s" id="s7">
+  <div class="in">
+    <div class="top"><p class="eyebrow" style="color:var(--cherry)">Timeline</p><span class="n">7/8</span></div>
+    <h2 class="big" style="margin:30px 0 60px">Locked in 11 Jan.<br>Unlocked 7 March.</h2>
+    <ul class="tl">
+      <li><b>Now</b><span>Join Signature (challenge entry included) or add the challenge to your plan. Early bird $199, limited to the first 15.</span></li>
+      <li><b>Sat 9 Jan, 12pm</b><span>Doors close</span></li>
+      <li><b>Week 0</b><span>Your first check in. Goal set, ASN body scan, progress photos (private, for judging only)</span></li>
+      <li><b>Mon 11 Jan</b><span>The Lock In starts. Block 1.</span></li>
+      <li><b>Halfway</b><span>Block 2 starts</span></li>
+      <li><b>The last week</b><span>The Unlock. Retest, padlocks off, winners announced.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 8 HOW TO ENTER -->
+<section class="s red" id="s8">
+  <div class="in">
+    <div class="top"><p class="eyebrow">Get in</p><span class="n">8/8</span></div>
+    <h2 class="big" style="margin:30px 0 70px;font-size:170px">Lock in<br>my spot.</h2>
+    <div class="price">
+      <div class="row"><span>Any FIT X plan, one payment</span><b>$249</b></div>
+      <div class="row"><span>Early bird entry, limited to the first 15</span><b>$199</b></div>
+      <div class="row"><span>On Signature (studio $120/wk, online $80/wk)</span><b>Included</b></div>
+    </div>
+    <div style="margin-top:auto">
+      <p class="lead" style="margin-bottom:28px">Doors close Saturday 9 January, 12pm.</p>
+      <p class="pill pill--bone">DM us LOCKIN and Loz will help you pick</p>
+      <p class="small" style="margin-top:28px">Women 16+ on a FIT X studio or online plan. Full T&amp;Cs apply.</p>
+    </div>
+  </div>
+</section>
+</body></html>
