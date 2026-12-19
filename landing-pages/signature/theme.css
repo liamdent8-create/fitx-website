@@ -42,9 +42,7 @@ body { background: var(--sig-pink); }
   background: #fff; color: var(--ink); font-weight: 700; font-size: 0.9rem; border: 2px solid var(--sig-red);
 }
 .hero__media { position: relative; align-self: center; border: 6px solid #fff; border-radius: var(--radius); overflow: hidden; aspect-ratio: 1 / 1; background: #fff; }
-.hero__media img, .hero__media video { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 0; }
-.hero__media video { position: absolute; inset: 0; opacity: 0; transition: opacity 400ms var(--ease); }
-.hero__media video.is-playing { opacity: 1; }
+.hero__media img { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 0; }
 
 /* Coach Loz quote band */
 .quote { background: var(--cream); }

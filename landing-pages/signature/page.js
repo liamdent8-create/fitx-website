@@ -1,12 +1,3 @@
-/* Hero loop: silent, plays only when reduced motion and data saver are off. The poster photo stays underneath. */
-(() => {
-  const loop = document.querySelector('[data-hero-loop]');
-  if (!loop || navigator.connection?.saveData || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  loop.preload = 'auto';
-  loop.addEventListener('playing', () => loop.classList.add('is-playing'), { once: true });
-  loop.play().catch(() => {});
-})();
-
 /* FIT X Signature: builds the recipe peek from config.js (runs before shared.js). */
 (() => {
   const C = window.PAGE_CONFIG;
