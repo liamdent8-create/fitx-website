@@ -26,6 +26,7 @@
         <a class="logo" href="#main" aria-label="FIT X Studio"><img src="../assets/logo/fitx-logo-white.png" alt="FIT X Studio" width="720" height="450"></a>
         <nav class="topnav" aria-label="Page sections">
           <a href="#prizes">Prizes</a>
+          <a href="../signature/">Signature</a>
           <a href="#timeline">How it works</a>
           <a href="#faq">FAQ</a>
         </nav>
@@ -53,27 +54,65 @@
     </section>
   </header>
 
-  <!-- Early bird bar with countdown -->
-  <div class="ebbar">
-    <div class="wrap">
-      <p class="ebbar__text" style="margin:0">
-        <span data-eb="open"><b>EARLY BIRD: <span data-money="earlyBirdEntry">$199</span> entry</b> · Limited to the first <span data-num="earlyBirdSpots">15</span> · Then <span data-money="lockInEntry">$249</span></span>
-        <span data-eb="closed">Early bird closed. Entry is <span data-money="lockInEntry">$249</span></span>
-      </p>
-      <div class="countdown" data-when="before" data-countdown role="timer" aria-live="off">
-        <span class="countdown__label">Doors close in</span>
-        <span class="countdown__units" aria-hidden="true">
-          <span class="countdown__unit"><b data-unit="d">0</b><small>Days</small></span>
-          <span class="countdown__unit"><b data-unit="h">0</b><small>Hrs</small></span>
-          <span class="countdown__unit"><b data-unit="m">0</b><small>Min</small></span>
-        </span>
-      </div>
-      <a class="text-link" data-href="links.waitlist" data-when="after" data-track="lockin_bar_waitlist">Doors are closed. Join the waitlist for the next Lock In</a>
-    </div>
-  </div>
-
   <main id="main">
-    <!-- 2. Router -->
+    <!-- 2. What is it -->
+    <section class="section about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="lock about__inner">
+          <p class="eyebrow accent">The challenge</p>
+          <h2 id="about-title">What is the Lock In?</h2>
+          <p class="lede">Spend 8 weeks working towards your specific fitness goals, all through our exclusive training app and one on one coaching experience. Whether you decide to train in studio or online, turn up and lock in this new year.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Everyone who locks in gets -->
+    <section class="section gets" aria-labelledby="gets-title">
+      <div class="wrap">
+        <p class="eyebrow accent">Included</p>
+        <h2 id="gets-title">Everyone who locks in gets</h2>
+        <div class="cards cards--3">
+          <div class="card"><h3>Free body scan with ASN.</h3><p>Before and after. <span data-text="text.scanLocation">Earlville</span>, Cairns.</p></div>
+          <div class="card"><h3>Exclusive access to our training app.</h3><p>Log your PBs, progress, workouts and the habits we set for your goal.</p></div>
+          <div class="card"><h3>Two training blocks.</h3><p>Programmed across the 8 weeks.</p></div>
+          <div class="card"><h3>Weekly challenges.</h3><p>Worth bonus points.</p></div>
+          <div class="card"><h3>A leaderboard, updated weekly.</h3><p>Points for workouts, classes, steps, habits and challenges.</p></div>
+          <div class="card"><h3>Your own padlock.</h3><p>On the wall on day one. Off on the last day.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Prizes -->
+    <section class="section cherry" id="prizes" aria-labelledby="prizes-title">
+      <div class="wrap">
+        <p class="eyebrow">The prizes</p>
+        <h2 id="prizes-title">3 winners. Over $5,800 in prizes. $2,400 cash.</h2>
+        <p class="lede" style="margin-bottom:1.75rem">Locking in looks different for everyone, so there are three ways to win.</p>
+        <div class="prize-cards" id="prize-cards"></div>
+      </div>
+    </section>
+
+    <!-- 5. Early bird bar with countdown -->
+    <div class="ebbar" id="entry">
+      <div class="wrap">
+        <p class="ebbar__text" style="margin:0">
+          <span data-eb="open"><b>EARLY BIRD: <span data-money="earlyBirdEntry">$199</span> entry</b> · Limited to the first <span data-num="earlyBirdSpots">15</span> · Then <span data-money="lockInEntry">$249</span></span>
+          <span data-eb="closed">Early bird closed. Entry is <span data-money="lockInEntry">$249</span></span>
+        </p>
+        <div class="countdown" data-when="before" data-countdown role="timer" aria-live="off">
+          <span class="countdown__label">Doors close in</span>
+          <span class="countdown__units" aria-hidden="true">
+            <span class="countdown__unit"><b data-unit="d">0</b><small>Days</small></span>
+            <span class="countdown__unit"><b data-unit="h">0</b><small>Hrs</small></span>
+            <span class="countdown__unit"><b data-unit="m">0</b><small>Min</small></span>
+          </span>
+        </div>
+        <a class="text-link" data-href="links.waitlist" data-when="after" data-track="lockin_bar_waitlist">Doors are closed. Join the waitlist for the next Lock In</a>
+      </div>
+    </div>
+
+    <!-- 6. Router: the bundles -->
     <section class="section" id="router" aria-labelledby="router-title">
       <div class="wrap">
         <p class="eyebrow accent">Get in</p>
@@ -115,6 +154,7 @@
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayStudio">$864</b></p>
               <a class="btn" data-href="links.signaturePrepay" data-track="lockin_router_new_studio_lock_it_all_in">Lock it all in</a>
               <a class="rcpt__alt" data-href="links.studioJoin" data-track="lockin_router_new_studio_pay_weekly">or pay <span data-money="signatureStudio">$120</span> weekly</a>
+              <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
           <p class="diff" data-show="studio"><span data-eb="closed">The difference: <b data-money="studioMore">$15</b>. That's 8 weeks of nutrition coaching for <span data-money="studioMore">$15</span>.</span><span data-eb="open">The difference: <b data-money="studioMoreEarly">$65</b> with the early bird. That's 8 weeks of nutrition coaching for <span data-money="studioMoreEarly">$65</span>.</span></p>
@@ -143,6 +183,7 @@
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayOnline">$576</b></p>
               <a class="btn" data-href="links.signatureOnlinePrepay" data-track="lockin_router_new_online_lock_it_all_in">Lock it all in</a>
               <a class="rcpt__alt" data-href="links.onlineApply" data-track="lockin_router_new_online_pay_weekly">or pay <span data-money="signatureOnline">$80</span> weekly</a>
+              <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
           <p class="diff" data-show="online"><span data-eb="closed">Signature Online is <b><span data-money="onlineLess">$33</span> less</b>, and nutrition coaching is included.</span><span data-eb="open">The difference: <b data-money="onlineMoreEarly">$17</b> with the early bird. That's 8 weeks of nutrition coaching for <span data-money="onlineMoreEarly">$17</span>.</span></p>
@@ -175,6 +216,7 @@
               </ul>
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayStudio">$864</b></p>
               <a class="btn" data-href="links.signatureUpgrade" data-track="lockin_router_member_upgrade">Upgrade to Signature</a>
+              <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
           <p class="panel__note"><b>How is the challenge different to my membership?</b> Your classes stay the same. The challenge adds habits set for your goal, weekly challenges, two training blocks in the app, the weekly leaderboard, a free ASN body scan before and after, challenge events and a shot at the prizes.</p>
@@ -205,6 +247,7 @@
               </ul>
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayOnline">$576</b></p>
               <a class="btn" data-href="links.signatureOnlineUpgrade" data-track="lockin_router_online_client_upgrade">Upgrade to Signature Online</a>
+              <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
           <p class="panel__note"><b>How is the challenge different to my plan?</b> Your program keeps going. The challenge adds habits set for your goal, weekly challenges, two training blocks in the app, the weekly leaderboard, a free ASN body scan before and after, challenge events and a shot at the prizes.</p>
@@ -213,34 +256,7 @@
       </div>
     </section>
 
-    <!-- 3. Everyone who locks in gets -->
-    <section class="section gets" aria-labelledby="gets-title" style="padding-top:0">
-      <div class="wrap">
-        <p class="eyebrow accent">Included</p>
-        <h2 id="gets-title">Everyone who locks in gets</h2>
-        <div class="cards cards--3">
-          <div class="card"><h3>Free body scan with ASN.</h3><p>Before and after. <span data-text="text.scanLocation">Earlville</span>, Cairns.</p></div>
-          <div class="card"><h3>Exclusive access to our training app.</h3><p>Log your PBs, progress, workouts and the habits we set for your goal.</p></div>
-          <div class="card"><h3>Two training blocks.</h3><p>Programmed across the 8 weeks.</p></div>
-          <div class="card"><h3>Weekly challenges.</h3><p>Worth bonus points.</p></div>
-          <div class="card"><h3>A leaderboard, updated weekly.</h3><p>Points for workouts, classes, steps, habits and challenges.</p></div>
-          <div class="card"><h3>Your own padlock.</h3><p>On the wall on day one. Off on the last day.</p></div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 4. Prizes -->
-    <section class="section cherry" id="prizes" aria-labelledby="prizes-title">
-      <div class="wrap">
-        <p class="eyebrow">The prizes</p>
-        <h2 id="prizes-title">3 winners. Over $5,800 in prizes. $2,400 cash.</h2>
-        <p class="lede" style="margin-bottom:1.75rem">Locking in looks different for everyone, so there are three ways to win.</p>
-        <div class="prize-cards" id="prize-cards"></div>
-      </div>
-    </section>
-
-    <!-- 5. Padlock -->
+    <!-- 7. Padlock -->
     <section class="section" aria-labelledby="lock-title">
       <div class="wrap lock">
         <p class="eyebrow accent">The padlock</p>
@@ -249,7 +265,7 @@
       </div>
     </section>
 
-    <!-- 6. Proof -->
+    <!-- 8. Proof -->
     <section class="section section--band" aria-labelledby="proof-title">
       <div class="wrap">
         <div class="stats">
@@ -269,7 +285,7 @@
       </div>
     </section>
 
-    <!-- 7. Timeline -->
+    <!-- 9. Timeline -->
     <section class="section" id="timeline" aria-labelledby="tl-title">
       <div class="wrap timeline-grid">
         <div>
@@ -287,7 +303,7 @@
       </div>
     </section>
 
-    <!-- 8. FAQ -->
+    <!-- 10. FAQ -->
     <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top:0">
       <div class="narrow">
         <h2 id="faq-title">FAQ</h2>
@@ -305,7 +321,7 @@
       </div>
     </section>
 
-    <!-- 9. Final CTA -->
+    <!-- 11. Final CTA -->
     <section class="section cherry final" aria-labelledby="final-title">
       <div class="narrow">
         <h2 id="final-title">Eight weeks from now you'll wish you started today.</h2>

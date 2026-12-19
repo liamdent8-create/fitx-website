@@ -26,7 +26,6 @@
           "mumsBubs",
           "hiit",
           "openGym",
-          "workshops",
           "app",
           "online",
           "minibar"
@@ -36,14 +35,19 @@
       {
         "id": "strength",
         "name": "Strength",
-        "weekly": 45,
+        "weekly": 40,
         "includes": [
           "strength",
           "mumsBubs",
           "hiit",
           "minibar"
         ],
-        "minimumTerm": "6 months"
+        "minimumTerm": "6 months",
+        "addOn": {
+          "text": "Pay $10 extra a week for open gym access",
+          "weekly": 10,
+          "includes": "openGym"
+        }
       },
       {
         "id": "pilates",
@@ -71,8 +75,7 @@
       "pilates": "Unlimited mat Pilates",
       "mumsBubs": "Mums and bubs classes",
       "hiit": "Saturday HIIT",
-      "openGym": "Open gym sessions",
-      "workshops": "Beginner workshops",
+      "openGym": "Open gym access",
       "app": "FIT X fitness app",
       "online": "Online coaching: 2 sessions a week in the app (no check-ins)",
       "minibar": "Mini bar access"

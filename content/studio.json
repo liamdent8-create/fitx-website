@@ -5,16 +5,16 @@
     "description": "Coached strength classes for women in Manunda, Cairns, plus mat Pilates, mums and bubs, Saturday HIIT and open gym. Women only. Try 2 weeks unlimited for $89."
   },
   "banner": {
-    "tag": "Now open",
+    "tag": "Available now",
     "text": "2 weeks unlimited for $89",
     "link": "Claim 2 weeks"
   },
   "hero": {
     "promoTop": "2 weeks",
     "promoBottom": "unlimited",
-    "badge": "$89 · no lock-in",
+    "badge": "$89 · no lock in",
     "headline": "Walk in feeling like you belong.",
-    "sub": "Coached strength and mat Pilates for women in Cairns. Your coach shows you every move from your first class.",
+    "sub": "Strength classes and mat Pilates for women in Cairns. Your coach shows you every move from your first class.",
     "cta": "Claim my 2 weeks",
     "trust": [
       "Women only",
@@ -26,11 +26,11 @@
   "ticker": [
     "Unlimited classes",
     "Coached strength",
+    "Capped classes",
     "Mat Pilates",
     "Mums and bubs",
     "Saturday HIIT",
     "Open gym",
-    "Beginner workshops",
     "Five-week training blocks",
     "Mini bar"
   ],
@@ -43,7 +43,7 @@
     "eyebrow": "Member results",
     "headline": "Stronger every block.",
     "sub": "Real results from FIT X members, shared with their permission.",
-    "empty": "[[NEEDS LAUREN: 4–8 member results with written consent: first name, photo training (not before/after), the result (e.g. first chin-up, squat PB), timeframe and a one-line quote.]]",
+    "empty": "",
     "cta": "Claim my 2 weeks"
   },
   "urgency": {
@@ -59,7 +59,18 @@
   "about": {
     "eyebrow": "The 2 week trial",
     "headline": "What do I get for $89?",
-    "body": "Two weeks of unlimited classes at FIT X Studio: coached strength, mat Pilates, mums and bubs and Saturday HIIT. Your coach shows you the main lifts, helps you pick your starting weights and keeps an eye on your form. If you love it, stay on as a Premium member at $75 a week, and your two trial weeks count towards your minimum term."
+    "body": "",
+    "points": [
+      "2 weeks of unlimited classes",
+      "Strength, mat Pilates, mums and bubs and Saturday HIIT",
+      "Capped classes, so your coach gets to you for every lift",
+      "Your coach shows you the main lifts",
+      "Help picking your starting weights",
+      "Your form checked every class",
+      "Mini bar coffee and protein shakes",
+      "No joining fee",
+      "Stay on as a Premium member at $75 a week and your 2 trial weeks count towards your minimum term"
+    ]
   },
   "included": {
     "eyebrow": "What's included",
@@ -98,14 +109,7 @@
         "title": "Your space, on your time.",
         "photo": "gym-floor-wide",
         "tone": "dark",
-        "detail": "Staffed open gym sessions on the timetable, for when you want to train on your own. Included in Premium and Open Gym memberships."
-      },
-      {
-        "label": "Beginner workshops",
-        "title": "Learn the lifts first.",
-        "photo": "dumbbell-rack",
-        "tone": "dark",
-        "detail": "Learn the technique and fundamentals before your first class, so you walk in confident. Included in Premium."
+        "detail": "Staffed open gym sessions on the timetable, for when you want to train on your own. Included in Premium and Open Gym memberships, or add it to Strength for $10 a week."
       },
       {
         "label": "Mini bar",
@@ -122,20 +126,20 @@
     "price": "$89",
     "priceNote": "2 weeks unlimited",
     "items": [
-      "Every class, as many as you like",
-      "A coach watching your form",
+      "Unlimited classes from our schedule",
+      "Capped classes. Your coach will guide you through every lift.",
       "Your first five-week training block started",
       "Mini bar coffee and protein shakes"
     ],
-    "extra": "[[NEEDS LAUREN: is there an opening bonus to add here (e.g. free grip socks or a FIT X tote for trial sign-ups)? Leave blank if not.]]",
+    "extra": "",
     "cta": "Claim my 2 weeks",
     "anchor": "Six strength classes at the casual price would cost {casualTotal}. Your trial is $89, and every class is included."
   },
   "app": {
     "eyebrow": "The FIT X app",
     "headline": "Your plan in your pocket.",
-    "body": "Premium members get the FIT X app with two programmed workouts a week, so you know exactly what to do on days you're not in class.",
-    "note": "[[NEEDS LAUREN: 2–3 screenshots of the app (no client names showing).]]"
+    "body": "Premium members get the FIT X app, with every workout from the class schedule in the app, plus 2 extra workouts a week.",
+    "note": ""
   },
   "checklist": {
     "eyebrow": "Premium membership",
@@ -145,8 +149,7 @@
       "Unlimited mat Pilates",
       "Mums and bubs",
       "Saturday HIIT",
-      "Open gym",
-      "Beginner workshops",
+      "Open gym access",
       "The FIT X app",
       "Mini bar"
     ]
@@ -167,24 +170,25 @@
     "headline": "Choose how you train.",
     "sub": "Every membership starts the same way: 2 weeks unlimited for $89. Love it? Choose how you'd like to keep training. Standard rates, GST included.",
     "premiumTag": "Best value",
-    "premiumBlurb": "Every class, open gym, workshops, the FIT X app and online coaching, on our shortest commitment.",
+    "premiumBlurb": "Every class, open gym access, the FIT X app and online coaching, on our shortest commitment.",
     "minimum": "{term} minimum",
     "cta": "Try 2 weeks for $89",
     "otherCta": "Try 2 weeks for $89",
-    "trialNote": "Try every class first, then choose. If you stay on Premium, your trial weeks count towards your 3-month minimum.",
+    "trialNote": "Try every class first, then choose. If you stay on Premium, your trial weeks count towards your 3 month minimum.",
     "packsLine": "Just after a casual class or a class pack?",
     "packsLink": "Buy them on the timetable page",
     "premiumWhyTitle": "Why Premium is the best value",
     "premiumWhy": [
-      "Every class, every week: strength, Pilates, mums and bubs, Saturday HIIT and open gym",
+      "Every class, every week: strength, Pilates, mums and bubs and Saturday HIIT",
+      "Open gym access, so you can train on your own time",
       "Our shortest commitment: 3 months (other memberships are 6)",
       "Train on the days you can't get in: 2 programmed sessions a week in the FIT X app",
-      "Learn the lifts first at our beginner workshops",
       "First offer of waitlist spots when a class is full"
     ],
-    "premiumValue": "Strength, Pilates and Open Gym bought separately: {separate} a week on 6-month terms. Premium: {premium} a week on a 3-month term, with the app, online coaching and workshops on top.",
+    "premiumValue": "Strength, Pilates and Open Gym bought separately: {separate} a week on 6 month terms. Premium: {premium} a week on a 3 month term, with the app and online coaching on top.",
     "compareTitle": "Compare memberships",
-    "compareTerm": "Minimum term"
+    "compareTerm": "Minimum term",
+    "addOnTag": "Add extra value"
   },
   "faq": {
     "eyebrow": "Questions",
@@ -192,10 +196,11 @@
   },
   "contact": {
     "headline": "Got a question?",
-    "sub": "Send us a DM, or call or email the studio. We'd love to hear from you.",
+    "sub": "Send us a DM or email the studio. We'd love to hear from you.",
     "dm": "DM us \"TRIAL\" on Instagram",
-    "form": "[[NEEDS LAUREN: approve a Jotform contact form (name, mobile, email, question) that saves to Google Sheets.]]",
-    "dmNote": "We'll ask about your goal and experience, then point you to the right start."
+    "form": "",
+    "dmNote": "We'll ask about your goal and experience, then point you to the right start.",
+    "tour": "Want a tour of the studio? Please email us first to book a time."
   },
   "marquee": "Strong · Confident · Never guessing",
   "location": {

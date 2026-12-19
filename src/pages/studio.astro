@@ -97,7 +97,6 @@ const jsonLd = {
   '@type': 'ExerciseGym',
   name: 'FIT X Studio',
   url: 'https://fitxstudio.com.au/studio',
-  telephone: site.phone,
   email: site.email,
   address: {
     '@type': 'PostalAddress',
@@ -205,7 +204,7 @@ const jsonLd = {
         ) : (
           <p data-reveal><T text={c.reviews.empty} /></p>
         )}
-        {results.length === 0 && <p class="small proof__todo" data-reveal><T text={c.results.empty} /></p>}
+        {results.length === 0 && c.results.empty && <p class="small proof__todo" data-reveal><T text={c.results.empty} /></p>}
         <div class="center results__cta" data-reveal><a class="btn btn--go btn--big" href={join} data-cta="results">{c.results.cta} <span class="arrow" aria-hidden="true">→</span></a></div>
       </div>
     </section>
@@ -227,7 +226,8 @@ const jsonLd = {
       <div class="narrow center">
         <p class="eyebrow" data-reveal>{c.about.eyebrow}</p>
         <h2 data-reveal style="--i:1">{c.about.headline}</h2>
-        <p class="lede" data-reveal style="--i:2"><T text={c.about.body} /></p>
+        {c.about.body && <p class="lede" data-reveal style="--i:2"><T text={c.about.body} /></p>}
+        {c.about.points && <ul class="about__points" data-reveal style="--i:2">{c.about.points.map((p) => <li>{p}</li>)}</ul>}
       </div>
     </section>
 
@@ -255,7 +255,7 @@ const jsonLd = {
           <p class="eyebrow" data-reveal>{c.bonus.eyebrow}</p>
           <h2 data-reveal style="--i:1">{c.bonus.headline}</h2>
           <ul class="ticks" data-reveal style="--i:2">{c.bonus.items.map((i) => <li>{i}</li>)}</ul>
-          <p class="small" data-reveal style="--i:3"><T text={c.bonus.extra} /></p>
+          {c.bonus.extra && <p class="small" data-reveal style="--i:3"><T text={c.bonus.extra} /></p>}
         </div>
         <div class="bonus__card panel" data-reveal style="--i:2">
           <p class="promo bonus__price">{c.bonus.price}</p>
@@ -274,7 +274,7 @@ const jsonLd = {
           <p class="eyebrow" data-reveal>{c.app.eyebrow}</p>
           <h2 data-reveal style="--i:1">{c.app.headline}</h2>
           <p class="lede" data-reveal style="--i:2">{c.app.body}</p>
-          <p class="small" data-reveal style="--i:3"><T text={c.app.note} /></p>
+          {c.app.note && <p class="small" data-reveal style="--i:3"><T text={c.app.note} /></p>}
         </div>
       </div>
     </section>
@@ -324,6 +324,7 @@ const jsonLd = {
               <h3 class="plan__name">{m.name}</h3>
               <p class="plan__price"><b>${m.weekly}</b>/week</p>
               <ul class="plan__list">{m.includes.map((k) => <li>{inc[k]}</li>)}</ul>
+              {(m as any).addOn && <p class="plan__addon"><span>{c.pricing.addOnTag}</span>{(m as any).addOn.text}</p>}
               <a class="btn btn--go btn--block" href={join} data-cta={`pricing-${m.id}`}>{c.pricing.otherCta}</a>
               <p class="plan__min">{termFor(m)}</p>
             </article>
@@ -382,12 +383,12 @@ const jsonLd = {
           <a class="btn btn--light btn--block btn--big" href={`https://ig.me/m/${site.dm.account}`} data-cta="contact-dm">{c.contact.dm}</a>
           <p class="small contact__dmnote">{c.contact.dmNote}</p>
           <div class="contact__rows">
-            <a href={`tel:${site.phone.replace(/\s/g, '')}`}><span>Call</span>{site.phone}</a>
             <a href={`mailto:${site.email}`}><span>Email</span>{site.email}</a>
             <a href={site.mapsUrl}><span>Visit</span>{site.address.street}, {site.address.suburb}</a>
             <p><span>Parking</span><T text={site.parking} /></p>
+            {c.contact.tour && <p><span>Tours</span>{c.contact.tour}</p>}
           </div>
-          <p class="small contact__todo"><T text={c.contact.form} /></p>
+          {c.contact.form && <p class="small contact__todo"><T text={c.contact.form} /></p>}
         </div>
       </div>
     </section>
@@ -563,6 +564,12 @@ const jsonLd = {
   .review cite { font-style: normal; font-weight: 700; color: var(--ink); }
   .proof__todo { margin-top: 1.25rem; }
 
+  .about__points { list-style: none; padding: 0; margin: 1.75rem auto 0; max-width: 34rem; display: grid; gap: 0.7rem; text-align: left; }
+  .about__points li { display: flex; gap: 0.8rem; align-items: flex-start; font-size: 1.08rem; line-height: 1.45; color: #fff; }
+  .about__points li::before { content: '✓'; flex: none; display: grid; place-items: center; width: 1.6rem; height: 1.6rem; margin-top: 0.05rem; border-radius: 50%; background: var(--accent); color: var(--navy); font-size: 0.8rem; font-weight: 900; }
+  .plan__addon { margin: 0.25rem 0 0.75rem; padding: 0.7rem 0.9rem; border-radius: 0.8rem; background: color-mix(in srgb, var(--accent) 16%, #fff); border: 1px dashed var(--accent); font-size: 0.9rem; font-weight: 600; line-height: 1.4; grid-area: addon; }
+  .plan__addon span { display: inline-block; margin-right: 0.45rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--accent); color: var(--navy); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+
   /* 14. Pricing */
   .pricing-head { margin-bottom: 2.5rem; }
   .plans { display: grid; gap: 1rem; }
@@ -571,7 +578,7 @@ const jsonLd = {
     .plans { grid-template-columns: 1fr 1fr; align-items: stretch; }
     .plan--premium { grid-row: span 3; }
     .plan:not(.plan--premium) {
-      display: grid; grid-template-columns: 1fr auto; grid-template-areas: 'name price' 'list list' 'btn btn' 'min min';
+      display: grid; grid-template-columns: 1fr auto; grid-template-areas: 'name price' 'list list' 'addon addon' 'btn btn' 'min min';
       align-items: baseline; column-gap: 1rem; padding: 1.4rem 1.6rem;
     }
     .plan:not(.plan--premium) .plan__name { grid-area: name; }
