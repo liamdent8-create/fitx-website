@@ -11,7 +11,7 @@ window.PAGE_CONFIG = {
   earlyBirdOpen: true,
 
   // The Bonuses section hides after this moment. Use the format 2026-12-31T23:59:00+10:00
-  bonusDeadline: '{{BONUS_DEADLINE}}',
+  bonusDeadline: '2027-01-01T00:00:00+10:00',
 
   prices: {
     signatureOnline: 80,
@@ -37,12 +37,12 @@ window.PAGE_CONFIG = {
   },
 
   links: {
-    onlineApply: '{{ONLINE_APPLY_URL}}',
+    onlineApply: 'https://form.jotform.com/263527753948068',
     signatureOnlinePrepay: 'https://square.link/u/BtfhfBee',
     signatureOnlineWeekly: 'https://square.link/u/jDQ6LgKf', // first week's payment
     lockIn: '../lockin/index.html', // works on the preview and on fitxstudio.com.au
-    igDm: '{{IG_DM_URL}}',
-    terms: '{{TERMS_URL}}',
+    igDm: 'https://ig.me/m/fitx.au',
+    terms: '../lockin/terms/',
     privacy: '../privacy/',
     instagramStudio: 'https://www.instagram.com/fitx.studio.au/',
     instagramBrand: 'https://www.instagram.com/fitx.au/',

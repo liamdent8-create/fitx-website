@@ -21,7 +21,7 @@ It's hidden from Google until launch (a `noindex` header in `public/_headers`).
 | Step | Who | Time |
 |---|---|---|
 | 1. Lauren says the site is ready (see "Before you switch") | Lauren | |
-| 2. Add fitxstudio.com.au to the Netlify project | Claude | 1 min |
+| 2. Add fitxstudio.com.au to the Netlify project | Claude | Done 20 Dec (www as alias). Pre-launch noindex removed and live build deployed |
 | 3. Change two records at Register.com | Liam | 5 min |
 | 4. Disconnect the domain in Square | Lauren or Liam | 2 min |
 | 5. Remove the pre-launch `noindex`, redeploy, check every page, email test | Claude + Lauren | 10 min |

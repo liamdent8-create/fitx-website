@@ -155,3 +155,6 @@
 /* Hero photo: keep the lifter's face and the plate in frame */
 .hero__media img { object-position: 50% 15%; }
 @media (min-width: 60rem) { .hero__media img { aspect-ratio: 3 / 4; } }
+
+/* Minor options sit after Signature */
+.rcpt--minor h3 { font-size: 1.5rem; }

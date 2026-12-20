@@ -1,7 +1,2 @@
-# PRE-LAUNCH: stops Google listing the test address (fitx-pages.netlify.app).
-# Delete this block on the day fitxstudio.com.au points here.
-/*
-  X-Robots-Tag: noindex
-
 /assets/*
   Cache-Control: public, max-age=604800

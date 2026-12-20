@@ -44,17 +44,16 @@ window.PAGE_CONFIG = {
   },
 
   links: {
-    studioJoin: '{{STUDIO_JOIN_URL}}',
+    studioJoin: '#ask',
     signaturePrepay: 'https://square.link/u/1fUYj2Cx',
     signatureOnlinePrepay: 'https://square.link/u/BtfhfBee',
-    onlineApply: '{{ONLINE_APPLY_URL}}',
+    onlineApply: '#ask',
     signatureStudio: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kZh4WVKUToDUy62z/cntr_11kZh4WVKUToCyTtEP?mbo_src=contracts-page', // Signature in studio, weekly (Mindbody contract)
     signatureOnlineWeekly: 'https://square.link/u/jDQ6LgKf', // Signature Online, first week's payment
     challengeFee: 'https://square.link/u/e8gZpJ9G', // early bird $199. Swap for the $249 link when the early bird closes
-    waitlist: '{{WAITLIST_URL}}',
     enquiryForm: 'https://form.jotform.com/263527753948068', // Jotform enquiry form
     igDm: 'https://ig.me/m/fitx.studio.au',
-    terms: '{{TERMS_URL}}',
+    terms: 'terms/',
     privacy: '../privacy/',
     instagramStudio: 'https://www.instagram.com/fitx.studio.au/',
     instagramBrand: 'https://www.instagram.com/fitx.au/',

@@ -1,11 +1,2 @@
-# PRE-LAUNCH: keeps search engines from listing the campaign pages while links are placeholders.
-# Delete these three blocks on launch day.
-/lockin/*
-  X-Robots-Tag: noindex
-/signature/*
-  X-Robots-Tag: noindex
-/online/*
-  X-Robots-Tag: noindex
-
 /assets/*
   Cache-Control: public, max-age=604800
