@@ -118,3 +118,8 @@ body { background: var(--sig-pink); }
 
 .footer { background: var(--cream); color: var(--ink); }
 .sticky-cta { background: var(--cream); }
+
+/* Top bar: Signature red so the white logo reads, matching the other pages */
+.topbar { background: var(--sig-red); color: #fff; }
+.topbar .topnav a { color: #fff; }
+.topbar a:focus-visible { outline-color: #fff; }
