@@ -89,8 +89,9 @@
 .prize { background: var(--bone); color: var(--ink); border-radius: 1.25rem; padding: 1.5rem 1.25rem; }
 .prize h3 { font: 400 1.9rem/1 var(--font-display); text-transform: uppercase; margin: 0 0 0.4rem; }
 .prize__who { font-size: 0.9rem; margin: 0 0 0.75rem; }
-.prize__cash { font: 400 clamp(2.6rem, 2rem + 2vw, 3.2rem)/1 var(--font-display); color: var(--cherry); margin: 0; text-transform: uppercase; }
-.prize__pv { font-weight: 700; font-size: 0.88rem; margin: 0.2rem 0 0.75rem; }
+.prize__pv { margin: 0.25rem 0 0.75rem; }
+.prize__pv span { display: block; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.prize__pv b { display: block; font: 400 clamp(2.6rem, 2rem + 2vw, 3.2rem)/1 var(--font-display); color: var(--cherry); }
 .prize dl { margin: 0; font-size: 0.9rem; }
 .prize dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0; border-bottom: 1px solid var(--blush); }
 .prize dt { min-width: 0; }

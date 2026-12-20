@@ -9,8 +9,7 @@
     <article class="prize">
       <h3>${esc(p.name)}</h3>
       <p class="prize__who">${esc(p.who)}</p>
-      <p class="prize__cash">${esc(p.cash)} cash</p>
-      <p class="prize__pv">Pack valued at ${val(p.items.reduce((t, [, v]) => t + (typeof v === 'number' ? v : 0), 0))}</p>
+      <p class="prize__pv"><span>Pack valued at</span> <b>${val(p.items.reduce((t, [, v]) => t + (typeof v === 'number' ? v : 0), 0))}</b></p>
       <dl>${p.items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${val(v)}</dd></div>`).join('')}</dl>
     </article>`).join('');
 })();
