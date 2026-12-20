@@ -5,13 +5,15 @@ The whole new site (Home, the $89 trial page, classes, timetable, FAQ, privacy, 
 **Test address (now):** https://fitx-pages.netlify.app
 It's hidden from Google until launch (a `noindex` header in `public/_headers`).
 
-## Where things are today (checked 21 Oct 2026, still true 17 Dec 2026)
+## Where things are today (checked 21 Oct 2026, rechecked 20 Dec 2026)
 
 | Record | Current value | What it does |
 |---|---|---|
 | Nameservers | `dns240.a.register.com`, `dns135.b.register.com`, `dns214.c.register.com`, `dns176.d.register.com` | DNS is managed at **Register.com** |
 | `fitxstudio.com.au` A | `199.34.228.165` | The current Square Online site |
 | `www` CNAME | `fitxstudio.com.au` | www follows the main address |
+| `go.fitxstudio.com.au` A | `199.34.228.191` | A separate Square address. **Leave it alone.** |
+| TXT | `google-site-verification=…` | Google verification. **Leave it alone.** |
 | MX (5 records) | `aspmx.l.google.com` + `alt1`–`alt4` | **Lauren's Google Workspace email. Do not touch these.** |
 
 ## Who does what
