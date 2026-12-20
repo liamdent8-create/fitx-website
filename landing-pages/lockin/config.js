@@ -52,6 +52,7 @@ window.PAGE_CONFIG = {
     signatureOnlineWeekly: 'https://square.link/u/jDQ6LgKf', // Signature Online, first week's payment
     challengeFee: 'https://square.link/u/e8gZpJ9G', // early bird $199. Swap for the $249 link when the early bird closes
     waitlist: '{{WAITLIST_URL}}',
+    enquiryForm: 'https://form.jotform.com/263527753948068', // Jotform enquiry form
     igDm: 'https://ig.me/m/fitx.studio.au',
     terms: '{{TERMS_URL}}',
     privacy: '../privacy/',

@@ -14,3 +14,16 @@
       <dl>${p.items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${val(v)}</dd></div>`).join('')}</dl>
     </article>`).join('');
 })();
+
+/* Enquiry form: load the Jotform URL from config.js and let Jotform resize the frame to fit. */
+(() => {
+  const f = document.getElementById('ask-frame');
+  const url = window.PAGE_CONFIG.links && window.PAGE_CONFIG.links.enquiryForm;
+  if (!f || !url) return;
+  f.src = url;
+  window.addEventListener('message', (e) => {
+    if (!/jotform\.com$/.test(new URL(e.origin).hostname) || typeof e.data !== 'string') return;
+    const [cmd, h] = e.data.split(':');
+    if (cmd === 'setHeight' && +h > 200) f.style.height = (+h + 20) + 'px';
+  });
+})();
