@@ -129,3 +129,16 @@
 
 /* Early bird bar now sits above the bundles */
 #entry { scroll-margin-top: 4rem; }
+
+/* Early bird shown as a discount */
+.rcpt s, .hero__price s, .ebbar__was { opacity: 0.6; font-weight: 600; text-decoration-thickness: 2px; }
+.rcpt__tot s { font-size: 0.6em; margin-right: 0.3rem; vertical-align: middle; }
+.rcpt__rows s { margin-right: 0.25rem; }
+.rcpt__eb { color: var(--cherry); font-weight: 700; }
+.rcpt__weekly { margin-top: 0.6rem; }
+.rcpt__fine { margin: 0.6rem 0 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
+.hero__price { display: inline-block; margin: 0.9rem 0 0.25rem; padding: 0.5rem 0.9rem; border-radius: 999px; background: rgba(250, 246, 246, 0.14); border: 1px solid rgba(250, 246, 246, 0.35); font-weight: 700; }
+.hero__price b { font-size: 1.15em; }
+.ebbar__save { display: inline-block; margin: 0 0.4rem; padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--cherry); color: var(--bone); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.04em; }
+.ebbar__was { margin-left: 0.2rem; }
+.rcpt__tot b { white-space: nowrap; }

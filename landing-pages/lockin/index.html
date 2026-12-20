@@ -40,6 +40,7 @@
           <p class="eyebrow">FIT X · THE 8 WEEK LOCK IN · STARTS MON 11 JAN</p>
           <h1 id="hero-title" data-headline><span class="hl hl--1">TURN UP.</span><span class="hl hl--2">LOCK IN.</span><span class="hl hl--3">WIN.</span></h1>
           <p class="hero__sub">8 weeks. 3 winners. Over $5,800 in prizes.</p>
+          <p class="hero__price" data-eb="open" data-when="before">Early bird entry <b data-money="earlyBirdEntry">$199</b> <s data-money="lockInEntry">$249</s> · Only <span data-num="earlyBirdSpots">15</span> spots</p>
           <div class="btn-row" data-sticky-anchor>
             <a class="btn" href="#router" data-when="before" data-track="lockin_hero_lock_in_my_spot">Lock in my spot</a>
             <a class="btn" data-href="links.waitlist" data-when="after" data-track="lockin_hero_waitlist">Doors are closed. Join the waitlist for the next Lock In</a>
@@ -97,7 +98,7 @@
     <div class="ebbar" id="entry">
       <div class="wrap">
         <p class="ebbar__text" style="margin:0">
-          <span data-eb="open"><b>EARLY BIRD: <span data-money="earlyBirdEntry">$199</span> entry</b> · Limited to the first <span data-num="earlyBirdSpots">15</span> · Then <span data-money="lockInEntry">$249</span></span>
+          <span data-eb="open"><b>EARLY BIRD ENTRY <span data-money="earlyBirdEntry">$199</span></b> <s class="ebbar__was" data-money="lockInEntry">$249</s> <span class="ebbar__save">SAVE <span data-money="ebSave">$50</span></span> Only <span data-num="earlyBirdSpots">15</span> early bird spots. When they're gone, entry is <span data-money="lockInEntry">$249</span>.</span>
           <span data-eb="closed">Early bird closed. Entry is <span data-money="lockInEntry">$249</span></span>
         </p>
         <div class="countdown" data-when="before" data-countdown role="timer" aria-live="off">
@@ -135,11 +136,11 @@
               <h3>FIT X PREMIUM + THE CHALLENGE</h3>
               <ul class="rcpt__rows">
                 <li><span>Premium, <span data-money="premium">$75</span>/wk × 8 weeks</span><b data-money="premiumWeeks">$600</b></li>
-                <li><span>Challenge entry</span><b data-money="lockInEntry">$249</b></li>
+                <li><span>Challenge entry</span><b><span data-eb="open"><s data-money="lockInEntry">$249</s> <span data-money="earlyBirdEntry">$199</span></span><span data-eb="closed" data-money="lockInEntry">$249</span></b></li>
                 <li class="rcpt__no"><span>Nutrition coaching</span><b>Not included</b></li>
               </ul>
-              <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="planLockStudio">$849</b></p>
-              <p class="rcpt__eb" data-eb="open"><span data-money="planLockStudioEarly">$799</span> with the early bird entry</p>
+              <p class="rcpt__tot"><span>Total for 8 weeks</span><b><span data-eb="open"><s data-money="planLockStudio">$849</s> <span data-money="planLockStudioEarly">$799</span></span><span data-eb="closed" data-money="planLockStudio">$849</span></b></p>
+              <p class="rcpt__eb" data-eb="open">Early bird: you save <span data-money="ebSave">$50</span>. Only the first <span data-num="earlyBirdSpots">15</span> get this price.</p>
               <a class="btn btn--outline" data-href="links.studioJoin" data-track="lockin_router_new_studio_join_add_challenge">Join + add the challenge</a>
             </article>
             <article class="rcpt rcpt--rec">
@@ -152,8 +153,9 @@
                 <li class="rcpt__yes"><span>Nutrition coaching</span><b>Included</b></li>
               </ul>
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayStudio">$864</b></p>
-              <a class="btn" data-href="links.signaturePrepay" data-track="lockin_router_new_studio_lock_it_all_in">Lock it all in</a>
-              <a class="rcpt__alt" data-href="links.studioJoin" data-track="lockin_router_new_studio_pay_weekly">or pay <span data-money="signatureStudio">$120</span> weekly</a>
+              <a class="btn" data-href="links.signaturePrepay" data-track="lockin_router_new_studio_upfront">Lock it all in: pay 8 weeks upfront</a>
+              <a class="btn btn--outline rcpt__weekly" data-href="links.signatureStudio" data-track="lockin_router_new_studio_weekly"><span>Or pay <span data-money="signatureStudio">$120</span> weekly</span></a>
+              <p class="rcpt__fine">Challenge entry included either way. 12 week minimum.</p>
               <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
@@ -164,11 +166,11 @@
               <h3>FIT X STRONG + THE CHALLENGE</h3>
               <ul class="rcpt__rows">
                 <li><span>Strong, <span data-money="strong">$45</span>/wk × 8 weeks</span><b data-money="strongWeeks">$360</b></li>
-                <li><span>Challenge entry</span><b data-money="lockInEntry">$249</b></li>
+                <li><span>Challenge entry</span><b><span data-eb="open"><s data-money="lockInEntry">$249</s> <span data-money="earlyBirdEntry">$199</span></span><span data-eb="closed" data-money="lockInEntry">$249</span></b></li>
                 <li class="rcpt__no"><span>Nutrition coaching</span><b>Not included</b></li>
               </ul>
-              <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="planLockOnline">$609</b></p>
-              <p class="rcpt__eb" data-eb="open"><span data-money="planLockOnlineEarly">$559</span> with the early bird entry</p>
+              <p class="rcpt__tot"><span>Total for 8 weeks</span><b><span data-eb="open"><s data-money="planLockOnline">$609</s> <span data-money="planLockOnlineEarly">$559</span></span><span data-eb="closed" data-money="planLockOnline">$609</span></b></p>
+              <p class="rcpt__eb" data-eb="open">Early bird: you save <span data-money="ebSave">$50</span>. Only the first <span data-num="earlyBirdSpots">15</span> get this price.</p>
               <a class="btn btn--outline" data-href="links.onlineApply" data-track="lockin_router_new_online_apply_add_challenge">Apply + add the challenge</a>
             </article>
             <article class="rcpt rcpt--rec">
@@ -181,8 +183,9 @@
                 <li class="rcpt__yes"><span>Nutrition coaching</span><b>Included</b></li>
               </ul>
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayOnline">$576</b></p>
-              <a class="btn" data-href="links.signatureOnlinePrepay" data-track="lockin_router_new_online_lock_it_all_in">Lock it all in</a>
-              <a class="rcpt__alt" data-href="links.onlineApply" data-track="lockin_router_new_online_pay_weekly">or pay <span data-money="signatureOnline">$80</span> weekly</a>
+              <a class="btn" data-href="links.signatureOnlinePrepay" data-track="lockin_router_new_online_upfront">Lock it all in: pay 8 weeks upfront</a>
+              <a class="btn btn--outline rcpt__weekly" data-href="links.signatureOnlineWeekly" data-track="lockin_router_new_online_weekly"><span>Or pay <span data-money="signatureOnline">$80</span> weekly</span></a>
+              <p class="rcpt__fine">Challenge entry included either way. 12 week minimum. Weekly starts with your first week's payment.</p>
               <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
@@ -199,10 +202,10 @@
               <h3>ADD THE CHALLENGE TO MY PLAN</h3>
               <ul class="rcpt__rows">
                 <li><span>Your plan</span><b>No change</b></li>
-                <li><span>Challenge entry</span><b data-money="lockInEntry">$249</b></li>
+                <li><span>Challenge entry</span><b><span data-eb="open"><s data-money="lockInEntry">$249</s> <span data-money="earlyBirdEntry">$199</span></span><span data-eb="closed" data-money="lockInEntry">$249</span></b></li>
               </ul>
-              <p class="rcpt__tot"><span>One payment</span><b data-money="lockInEntry">$249</b></p>
-              <p class="rcpt__eb" data-eb="open"><span data-money="earlyBirdEntry">$199</span> with the early bird entry</p>
+              <p class="rcpt__tot"><span>One payment</span><b><span data-eb="open"><s data-money="lockInEntry">$249</s> <span data-money="earlyBirdEntry">$199</span></span><span data-eb="closed" data-money="lockInEntry">$249</span></b></p>
+              <p class="rcpt__eb" data-eb="open">Early bird: you save <span data-money="ebSave">$50</span>. Only the first <span data-num="earlyBirdSpots">15</span> get this price.</p>
               <a class="btn btn--outline" data-href="links.challengeFee" data-track="lockin_router_member_add_challenge">Add the challenge to my plan</a>
             </article>
             <article class="rcpt rcpt--rec">
@@ -215,7 +218,9 @@
                 <li class="rcpt__yes"><span>Nutrition coaching</span><b>Included</b></li>
               </ul>
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayStudio">$864</b></p>
-              <a class="btn" data-href="links.signatureUpgrade" data-track="lockin_router_member_upgrade">Upgrade to Signature</a>
+              <a class="btn" data-href="links.signaturePrepay" data-track="lockin_router_member_studio_upfront">Lock it all in: pay 8 weeks upfront</a>
+              <a class="btn btn--outline rcpt__weekly" data-href="links.signatureStudio" data-track="lockin_router_member_studio_weekly"><span>Or pay <span data-money="signatureStudio">$120</span> weekly</span></a>
+              <p class="rcpt__fine">Challenge entry included either way. 12 week minimum.</p>
               <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>
@@ -230,10 +235,10 @@
               <h3>ADD THE CHALLENGE TO MY PLAN</h3>
               <ul class="rcpt__rows">
                 <li><span>Your program</span><b>No change</b></li>
-                <li><span>Challenge entry</span><b data-money="lockInEntry">$249</b></li>
+                <li><span>Challenge entry</span><b><span data-eb="open"><s data-money="lockInEntry">$249</s> <span data-money="earlyBirdEntry">$199</span></span><span data-eb="closed" data-money="lockInEntry">$249</span></b></li>
               </ul>
-              <p class="rcpt__tot"><span>One payment</span><b data-money="lockInEntry">$249</b></p>
-              <p class="rcpt__eb" data-eb="open"><span data-money="earlyBirdEntry">$199</span> with the early bird entry</p>
+              <p class="rcpt__tot"><span>One payment</span><b><span data-eb="open"><s data-money="lockInEntry">$249</s> <span data-money="earlyBirdEntry">$199</span></span><span data-eb="closed" data-money="lockInEntry">$249</span></b></p>
+              <p class="rcpt__eb" data-eb="open">Early bird: you save <span data-money="ebSave">$50</span>. Only the first <span data-num="earlyBirdSpots">15</span> get this price.</p>
               <a class="btn btn--outline" data-href="links.challengeFee" data-track="lockin_router_online_client_add_challenge">Add the challenge to my plan</a>
             </article>
             <article class="rcpt rcpt--rec">
@@ -246,7 +251,9 @@
                 <li class="rcpt__yes"><span>Nutrition coaching</span><b>Included</b></li>
               </ul>
               <p class="rcpt__tot"><span>Total for 8 weeks</span><b data-money="prepayOnline">$576</b></p>
-              <a class="btn" data-href="links.signatureOnlineUpgrade" data-track="lockin_router_online_client_upgrade">Upgrade to Signature Online</a>
+              <a class="btn" data-href="links.signatureOnlinePrepay" data-track="lockin_router_online_client_online_upfront">Lock it all in: pay 8 weeks upfront</a>
+              <a class="btn btn--outline rcpt__weekly" data-href="links.signatureOnlineWeekly" data-track="lockin_router_online_client_online_weekly"><span>Or pay <span data-money="signatureOnline">$80</span> weekly</span></a>
+              <p class="rcpt__fine">Challenge entry included either way. 12 week minimum. Weekly starts with your first week's payment.</p>
               <a class="rcpt__more" href="../signature/" data-track="lockin_see_signature">What's in FIT X Signature? See the package →</a>
             </article>
           </div>

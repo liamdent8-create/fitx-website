@@ -38,11 +38,12 @@ window.PAGE_CONFIG = {
 
   links: {
     onlineApply: '{{ONLINE_APPLY_URL}}',
-    signatureOnlinePrepay: '{{SIGNATURE_ONLINE_PREPAY_URL}}',
+    signatureOnlinePrepay: 'https://square.link/u/BtfhfBee',
+    signatureOnlineWeekly: 'https://square.link/u/jDQ6LgKf', // first week's payment
     lockIn: '../lockin/index.html', // works on the preview and on fitxstudio.com.au
     igDm: '{{IG_DM_URL}}',
     terms: '{{TERMS_URL}}',
-    privacy: '{{PRIVACY_URL}}',
+    privacy: '../privacy/',
     instagramStudio: 'https://www.instagram.com/fitx.studio.au/',
     instagramBrand: 'https://www.instagram.com/fitx.au/',
   },

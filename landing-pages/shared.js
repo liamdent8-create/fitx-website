@@ -36,6 +36,7 @@
     d.minOnlineUpfront = d.prepayOnline + p.signatureOnline * (p.minTermWeeks - wk);
   }
   if (p.premium && p.lockInEntry) {
+    d.ebSave = p.lockInEntry - p.earlyBirdEntry;
     d.planLockStudio = p.premium * wk + p.lockInEntry;
     d.planLockStudioEarly = p.premium * wk + p.earlyBirdEntry;
     d.studioMore = d.prepayStudio - d.planLockStudio;

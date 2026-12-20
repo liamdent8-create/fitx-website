@@ -40,12 +40,14 @@ window.PAGE_CONFIG = {
   },
 
   links: {
-    signatureStudio: '{{SIGNATURE_STUDIO_URL}}',
+    signatureStudio: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kZh4WVKUToDUy62z/cntr_11kZh4WVKUToCyTtEP?mbo_src=contracts-page',
     onlineApply: '{{ONLINE_APPLY_URL}}',
-    signaturePrepay: '{{SIGNATURE_PREPAY_URL}}',
-    igDm: '{{IG_DM_URL}}',
+    signaturePrepay: 'https://square.link/u/1fUYj2Cx',
+    signatureOnlinePrepay: 'https://square.link/u/BtfhfBee',
+    signatureOnlineWeekly: 'https://square.link/u/jDQ6LgKf',
+    igDm: 'https://ig.me/m/fitx.studio.au',
     terms: '{{TERMS_URL}}',
-    privacy: '{{PRIVACY_URL}}',
+    privacy: '../privacy/',
     instagramStudio: 'https://www.instagram.com/fitx.studio.au/',
     instagramBrand: 'https://www.instagram.com/fitx.au/',
   },
