@@ -22,7 +22,7 @@ window.PAGE_CONFIG = {
     earlyBirdSpots: 15,
     prepayWeeks: 8,
     prepayDiscount: 0.1,
-    minTermWeeks: 12,
+    minTermWeeks: 8,
   },
 
   dates: {
@@ -52,7 +52,7 @@ window.PAGE_CONFIG = {
     setupTime: 'New clients start every Monday.',
     newBlockStrong: 'A new training block every 6 weeks',
     newBlockSignature: 'A new training block every 4 weeks',
-    minTerm: '12 week minimum on all plans',
+    minTerm: '8 week minimum on Signature Online, 12 weeks on Strong and Fuel',
     cancellationNotice: "Cancellation requires 4 weeks' notice.",
     replyTime: 'an hour',
   },

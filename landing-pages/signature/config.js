@@ -23,7 +23,7 @@ window.PAGE_CONFIG = {
     earlyBirdEntry: 199,
     prepayWeeks: 8,
     prepayDiscount: 0.1,
-    minTermWeeks: 12,
+    minTermWeeks: 8,
   },
 
   dates: {
